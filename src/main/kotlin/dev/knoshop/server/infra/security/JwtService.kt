@@ -1,1 +1,57 @@
-cGFja2FnZSBkZXYua25vc2hvcC5zZXJ2ZXIuaW5mcmEuc2VjdXJpdHkKCmltcG9ydCBpby5qc29ud2VidG9rZW4uQ2xhaW1zCmltcG9ydCBpby5qc29ud2VidG9rZW4uSnd0cwppbXBvcnQgaW8uanNvbndlYnRva2VuLmlvLkRlY29kZXJzCmltcG9ydCBpby5qc29ud2VidG9rZW4uc2VjdXJpdHkuS2V5cwppbXBvcnQgb3JnLnNwcmluZ2ZyYW1ld29yay5iZWFucy5mYWN0b3J5LmFubm90YXRpb24uVmFsdWUKaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsuc3RlcmVvdHlwZS5TZXJ2aWNlCmltcG9ydCBqYXZhLnRpbWUuSW5zdGFudAppbXBvcnQgamF2YS51dGlsLkRhdGUKaW1wb3J0IGphdmEudXRpbC5VVUlECmltcG9ydCBqYXZheC5jcnlwdG8uU2VjcmV0S2V5CgpAU2VydmljZQpjbGFzcyBKd3RTZXJ2aWNlKAogICAgQFZhbHVlKCJcJHtrbm9zaG9wLmFkbWluLmp3dC1zZWNyZXR9Iikgc2VjcmV0OiBTdHJpbmcsCiAgICBAVmFsdWUoIlwke2tub3Nob3AuYWRtaW4uYWNjZXNzLW1pbnV0ZXM6MzB9IikgcHJpdmF0ZSB2YWwgYWNjZXNzTWludXRlczogTG9uZywKICAgIEBWYWx1ZSgiXCR7a25vc2hvcC5hZG1pbi5yZWZyZXNoLWRheXM6N30iKSBwcml2YXRlIHZhbCByZWZyZXNoRGF5czogTG9uZwopIHsKICAgIHByaXZhdGUgdmFsIGtleTogU2VjcmV0S2V5ID0gS2V5cy5obWFjU2hhS2V5Rm9yKERlY29kZXJzLkJBU0U2NC5kZWNvZGUoc2VjcmV0KSkKCiAgICBmdW4gaXNzdWUodXNlcm5hbWU6IFN0cmluZyk6IFRva2VuUGFpciB7CiAgICAgICAgdmFsIG5vdyA9IEluc3RhbnQubm93KCkKICAgICAgICB2YWwgYWNjZXNzID0gSnd0cy5idWlsZGVyKCkKICAgICAgICAgICAgLnN1YmplY3QodXNlcm5hbWUpCiAgICAgICAgICAgIC5pZChVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpKQogICAgICAgICAgICAuaXNzdWVkQXQoRGF0ZS5mcm9tKG5vdykpCiAgICAgICAgICAgIC5leHBpcmF0aW9uKERhdGUuZnJvbShub3cucGx1c1NlY29uZHMoYWNjZXNzTWludXRlcyAqIDYwKSkpCiAgICAgICAgICAgIC5jbGFpbSgidHlwIiwgImFjY2VzcyIpCiAgICAgICAgICAgIC5zaWduV2l0aChrZXkpCiAgICAgICAgICAgIC5jb21wYWN0KCkKICAgICAgICB2YWwgcmVmcmVzaCA9IEp3dHMuYnVpbGRlcigpCiAgICAgICAgICAgIC5zdWJqZWN0KHVzZXJuYW1lKQogICAgICAgICAgICAuaWQoVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKSkKICAgICAgICAgICAgLmlzc3VlZEF0KERhdGUuZnJvbShub3cpKQogICAgICAgICAgICAuZXhwaXJhdGlvbihEYXRlLmZyb20obm93LnBsdXNTZWNvbmRzKHJlZnJlc2hEYXlzICogODY0MDApKSkKICAgICAgICAgICAgLmNsYWltKCJ0eXAiLCAicmVmcmVzaCIpCiAgICAgICAgICAgIC5zaWduV2l0aChrZXkpCiAgICAgICAgICAgIC5jb21wYWN0KCkKICAgICAgICByZXR1cm4gVG9rZW5QYWlyKGFjY2VzcywgcmVmcmVzaCwgYWNjZXNzTWludXRlcyAqIDYwKQogICAgfQoKICAgIGZ1biBwYXJzZSh0b2tlbjogU3RyaW5nKTogQ2xhaW1zID0KICAgICAgICBKd3RzLnBhcnNlcigpLnZlcmlmeVdpdGgoa2V5KS5idWlsZCgpLnBhcnNlU2lnbmVkQ2xhaW1zKHRva2VuKS5wYXlsb2FkCgogICAgZnVuIHZhbGlkYXRlQWNjZXNzKHRva2VuOiBTdHJpbmcpOiBTdHJpbmc/ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHZhbCBjbGFpbXMgPSBwYXJzZSh0b2tlbikKICAgICAgICBpZiAoY2xhaW1zWyJ0eXAiXSA9PSAiYWNjZXNzIiAmJiBjbGFpbXMuZXhwaXJhdGlvbi5hZnRlcihEYXRlKCkpKSBjbGFpbXMuc3ViamVjdCBlbHNlIG51bGwKICAgIH0uZ2V0T3JOdWxsKCkKCiAgICBmdW4gdmFsaWRhdGVSZWZyZXNoKHRva2VuOiBTdHJpbmcpOiBTdHJpbmc/ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHZhbCBjbGFpbXMgPSBwYXJzZSh0b2tlbikKICAgICAgICBpZiAoY2xhaW1zWyJ0eXAiXSA9PSAicmVmcmVzaCIgJiYgY2xhaW1zLmV4cGlyYXRpb24uYWZ0ZXIoRGF0ZSgpKSkgY2xhaW1zLnN1YmplY3QgZWxzZSBudWxsCiAgICB9LmdldE9yTnVsbCgpCgogICAgZGF0YSBjbGFzcyBUb2tlblBhaXIodmFsIGFjY2Vzc1Rva2VuOiBTdHJpbmcsIHZhbCByZWZyZXNoVG9rZW46IFN0cmluZywgdmFsIGV4cGlyZXNJbjogTG9uZykKfQo=
+package dev.knoshop.server.infra.security
+
+import io.jsonwebtoken.Claims
+import io.jsonwebtoken.Jwts
+import io.jsonwebtoken.io.Decoders
+import io.jsonwebtoken.security.Keys
+import org.springframework.beans.factory.annotation.Value
+import org.springframework.stereotype.Service
+import java.time.Instant
+import java.util.Date
+import java.util.UUID
+import javax.crypto.SecretKey
+
+@Service
+class JwtService(
+    @Value("\${knoshop.admin.jwt-secret}") secret: String,
+    @Value("\${knoshop.admin.access-minutes:30}") private val accessMinutes: Long,
+    @Value("\${knoshop.admin.refresh-days:7}") private val refreshDays: Long
+) {
+    private val key: SecretKey = Keys.hmacShaKeyFor(Decoders.BASE64.decode(secret))
+
+    fun issue(username: String): TokenPair {
+        val now = Instant.now()
+        val access = Jwts.builder()
+            .subject(username)
+            .id(UUID.randomUUID().toString())
+            .issuedAt(Date.from(now))
+            .expiration(Date.from(now.plusSeconds(accessMinutes * 60)))
+            .claim("typ", "access")
+            .signWith(key)
+            .compact()
+        val refresh = Jwts.builder()
+            .subject(username)
+            .id(UUID.randomUUID().toString())
+            .issuedAt(Date.from(now))
+            .expiration(Date.from(now.plusSeconds(refreshDays * 86400)))
+            .claim("typ", "refresh")
+            .signWith(key)
+            .compact()
+        return TokenPair(access, refresh, accessMinutes * 60)
+    }
+
+    fun parse(token: String): Claims =
+        Jwts.parser().verifyWith(key).build().parseSignedClaims(token).payload
+
+    fun validateAccess(token: String): String? = runCatching {
+        val claims = parse(token)
+        if (claims["typ"] == "access" && claims.expiration.after(Date())) claims.subject else null
+    }.getOrNull()
+
+    fun validateRefresh(token: String): String? = runCatching {
+        val claims = parse(token)
+        if (claims["typ"] == "refresh" && claims.expiration.after(Date())) claims.subject else null
+    }.getOrNull()
+
+    data class TokenPair(val accessToken: String, val refreshToken: String, val expiresIn: Long)
+}

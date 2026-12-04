@@ -1,1 +1,51 @@
-c3ByaW5nOgogIGFwcGxpY2F0aW9uOgogICAgbmFtZToga25vc2hvcC1zZXJ2ZXIKICBkYXRhc291cmNlOgogICAgdXJsOiAke0tTSE9QX0RCX1VSTDpqZGJjOnBvc3RncmVzcWw6Ly9sb2NhbGhvc3Q6NTQzMi9rbm9zaG9wfQogICAgdXNlcm5hbWU6ICR7S1NIT1BfREJfVVNFUjprbm9zaG9wfQogICAgcGFzc3dvcmQ6ICR7S1NIT1BfREJfUEFTU1dPUkQ6a25vc2hvcH0KICBqcGE6CiAgICBoaWJlcm5hdGU6CiAgICAgIGRkbC1hdXRvOiB2YWxpZGF0ZQogICAgb3Blbi1pbi12aWV3OiBmYWxzZQogICAgcHJvcGVydGllczoKICAgICAgaGliZXJuYXRlLmZvcm1hdF9zcWw6IGZhbHNlCiAgZmx5d2F5OgogICAgZW5hYmxlZDogdHJ1ZQogIGNhY2hlOgogICAgY2FjaGUtbmFtZXM6IHJlc29sdmUKICBqYWNrc29uOgogICAgZGVmYXVsdC1wcm9wZXJ0eS1pbmNsdXNpb246IG5vbl9udWxsCgpzZXJ2ZXI6CiAgcG9ydDogODA4MQoKbWFuYWdlbWVudDoKICBlbmRwb2ludHM6CiAgICB3ZWI6CiAgICAgIGV4cG9zdXJlOgogICAgICAgIGluY2x1ZGU6IGhlYWx0aCxpbmZvLG1ldHJpY3MKICBlbmRwb2ludDoKICAgIGhlYWx0aDoKICAgICAgc2hvdy1kZXRhaWxzOiBuZXZlcgoKc3ByaW5nZG9jOgogIHN3YWdnZXItdWk6CiAgICBwYXRoOiAvc3dhZ2dlci11aS5odG1sCgprbm9zaG9wOgogIGFwaS1rZXk6ICR7S1NIT1BfQVBJX0tFWTpkZXYtYXBpLWtleX0KICBhZG1pbjoKICAgIGJvb3RzdHJhcC11c2VybmFtZTogJHtLU0hPUF9BRE1JTl9VU0VSOmFkbWlufQogICAgYm9vdHN0cmFwLXBhc3N3b3JkOiAke0tTSE9QX0FETUlOX1BBU1NXT1JEOmFkbWluMTIzNDV9CiAgICBqd3Qtc2VjcmV0OiAke0tTSE9QX0pXVF9TRUNSRVQ6WkdWMkxXOXViSGt0YTI1emFHOXdMWE5sWTNKbGRDMXJaWGt0TXpJdFlubDBaWE1oSVE9PX0KICAgIGFjY2Vzcy1taW51dGVzOiAzMAogICAgcmVmcmVzaC1kYXlzOiA3CiAgcmVzb2x2ZToKICAgIGNhY2hlLXR0bC1taW51dGVzOiA1CiAgICBmYWxsYmFjay1lbmFibGVkOiB0cnVlCgpsb2dnaW5nOgogIGxldmVsOgogICAgZGV2Lmtub3Nob3A6IElORk8K
+spring:
+  application:
+    name: knoshop-server
+  datasource:
+    url: ${KSHOP_DB_URL:jdbc:postgresql://localhost:5432/knoshop}
+    username: ${KSHOP_DB_USER:knoshop}
+    password: ${KSHOP_DB_PASSWORD:knoshop}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate.format_sql: false
+  flyway:
+    enabled: true
+  cache:
+    cache-names: resolve
+  jackson:
+    default-property-inclusion: non_null
+
+server:
+  port: 8081
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: never
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+knoshop:
+  api-key: ${KSHOP_API_KEY:dev-api-key}
+  admin:
+    bootstrap-username: ${KSHOP_ADMIN_USER:admin}
+    bootstrap-password: ${KSHOP_ADMIN_PASSWORD:admin12345}
+    jwt-secret: ${KSHOP_JWT_SECRET:ZGV2LW9ubHkta25zaG9wLXNlY3JldC1rZXktMzItYnl0ZXMhIQ==}
+    access-minutes: 30
+    refresh-days: 7
+  resolve:
+    cache-ttl-minutes: 5
+    fallback-enabled: true
+
+logging:
+  level:
+    dev.knoshop: INFO

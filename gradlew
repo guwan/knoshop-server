@@ -1,1 +1,10 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaApzZXQgLUVldW8gcGlwZWZhaWwKCiMg6L276YePIHdyYXBwZXLvvJrkvb/nlKggUEFUSCDkuK3nmoQgR3JhZGxlIDkuMivjgIIKIyBDSSDpgJrov4cgZ3JhZGxlL2FjdGlvbnMvc2V0dXAtZ3JhZGxlIOazqOWFpSBncmFkbGXvvJvmnKzlnLDor7flhYjlronoo4UgR3JhZGxlIDkuMiDmiJbmm7Tpq5jniYjmnKzjgIIKaWYgISBjb21tYW5kIC12IGdyYWRsZSA+L2Rldi9udWxsIDI+JjE7IHRoZW4KICBwcmludGYgJ2dyYWRsZSBub3QgZm91bmQgaW4gUEFUSC4gSW5zdGFsbCBHcmFkbGUgOS4yKyBvciB1c2UgYW4gSURFIHdpdGggR3JhZGxlIHN1cHBvcnQuXG4nID4mMgogIGV4aXQgMQpmaQpleGVjIGdyYWRsZSAiJEAiCg==
+#!/usr/bin/env bash
+set -Eeuo pipefail
+
+# 轻量 wrapper：使用 PATH 中的 Gradle 9.2+。
+# CI 通过 gradle/actions/setup-gradle 注入 gradle；本地请先安装 Gradle 9.2 或更高版本。
+if ! command -v gradle >/dev/null 2>&1; then
+  printf 'gradle not found in PATH. Install Gradle 9.2+ or use an IDE with Gradle support.\n' >&2
+  exit 1
+fi
+exec gradle "$@"

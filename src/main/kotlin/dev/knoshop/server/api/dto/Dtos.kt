@@ -1,1 +1,149 @@
-cGFja2FnZSBkZXYua25vc2hvcC5zZXJ2ZXIuYXBpLmR0bwoKaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5kb21haW4uZW50aXR5LkF1ZGl0TG9nCmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLmVudGl0eS5Pc1JlbGVhc2UKaW1wb3J0IGphdmEudGltZS5JbnN0YW50CmltcG9ydCBqYXZhLnRpbWUuTG9jYWxEYXRlCgpkYXRhIGNsYXNzIEFwaUVycm9yQm9keSgKICAgIHZhbCBjb2RlOiBTdHJpbmcsCiAgICB2YWwgbWVzc2FnZTogU3RyaW5nLAogICAgdmFsIGRldGFpbHM6IE1hcDxTdHJpbmcsIEFueT8+ID0gZW1wdHlNYXAoKSwKICAgIHZhbCB0cmFjZUlkOiBTdHJpbmcKKQoKZGF0YSBjbGFzcyBSZXNvbHZlUmVxdWVzdER0bygKICAgIHZhbCBvc0ZhbWlseTogU3RyaW5nLAogICAgdmFsIG9zVmVyc2lvbjogU3RyaW5nLAogICAgdmFsIGFyY2g6IFN0cmluZywKICAgIHZhbCBwYWNrQ29kZTogU3RyaW5nLAogICAgdmFsIG92ZXJyaWRlczogTWFwPFN0cmluZywgU3RyaW5nPj8gPSBudWxsCikKCmRhdGEgY2xhc3MgUmVzb2x2ZWRJdGVtRHRvKAogICAgdmFsIGtleTogU3RyaW5nLAogICAgdmFsIHZlcnNpb246IFN0cmluZywKICAgIHZhbCBtZXRob2Q6IFN0cmluZywKICAgIHZhbCBzb3VyY2U6IFN0cmluZywKICAgIHZhbCBwYWNrYWdlTmFtZTogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgdmVuZG9yOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBhbHRlcm5hdGl2ZXM6IExpc3Q8U3RyaW5nPiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIG5vdGVzOiBTdHJpbmc/ID0gbnVsbAopCgpkYXRhIGNsYXNzIFJlc29sdmVkU2NyaXB0RHRvKAogICAgdmFsIHJlcG86IFN0cmluZywKICAgIHZhbCByZWY6IFN0cmluZywKICAgIHZhbCBwYXRoOiBTdHJpbmcsCiAgICB2YWwgc2hhMjU2OiBTdHJpbmcKKQoKZGF0YSBjbGFzcyBSZXNvbHZlUmVzcG9uc2VEdG8oCiAgICB2YWwgdHJhY2VJZDogU3RyaW5nLAogICAgdmFsIG9zOiBPc01hdGNoRHRvLAogICAgdmFsIHBhY2s6IFBhY2tEdG8sCiAgICB2YWwgaXRlbXM6IExpc3Q8UmVzb2x2ZWRJdGVtRHRvPiwKICAgIHZhbCBzY3JpcHQ6IFJlc29sdmVkU2NyaXB0RHRvLAogICAgdmFsIGNhY2hlZDogQm9vbGVhbiA9IGZhbHNlCikKCmRhdGEgY2xhc3MgT3NNYXRjaER0bygKICAgIHZhbCBmYW1pbHk6IFN0cmluZywKICAgIHZhbCB2ZXJzaW9uOiBTdHJpbmcsCiAgICB2YWwgYXJjaDogU3RyaW5nLAogICAgdmFsIG1hdGNoZWQ6IFN0cmluZywKICAgIHZhbCBmcm9tVmVyc2lvbjogU3RyaW5nPyA9IG51bGwKKQoKZGF0YSBjbGFzcyBQYWNrRHRvKAogICAgdmFsIGNvZGU6IFN0cmluZywKICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICB2YWwgZGVzY3JpcHRpb246IFN0cmluZz8gPSBudWxsCikKCmRhdGEgY2xhc3MgUGFja2FnZUR0bygKICAgIHZhbCBrZXk6IFN0cmluZywKICAgIHZhbCB2ZXJzaW9uOiBTdHJpbmcsCiAgICB2YWwgbWV0aG9kOiBTdHJpbmcsCiAgICB2YWwgc291cmNlOiBTdHJpbmcsCiAgICB2YWwgcGFja2FnZU5hbWU6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHZlbmRvcjogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgcHVibGlzaGVkOiBCb29sZWFuID0gdHJ1ZQopCgpkYXRhIGNsYXNzIFNjcmlwdER0bygKICAgIHZhbCByZXBvOiBTdHJpbmcsCiAgICB2YWwgcmVmOiBTdHJpbmcsCiAgICB2YWwgcGF0aDogU3RyaW5nLAogICAgdmFsIHNoYTI1NjogU3RyaW5nLAogICAgdmFsIHB1Ymxpc2hlZEF0OiBJbnN0YW50PwopCgpkYXRhIGNsYXNzIEFkbWluTG9naW5SZXF1ZXN0KHZhbCB1c2VybmFtZTogU3RyaW5nLCB2YWwgcGFzc3dvcmQ6IFN0cmluZykKZGF0YSBjbGFzcyBUb2tlblJlc3BvbnNlKHZhbCBhY2Nlc3NUb2tlbjogU3RyaW5nLCB2YWwgcmVmcmVzaFRva2VuOiBTdHJpbmcsIHZhbCBleHBpcmVzSW46IExvbmcpCmRhdGEgY2xhc3MgUmVmcmVzaFJlcXVlc3QodmFsIHJlZnJlc2hUb2tlbjogU3RyaW5nKQoKZGF0YSBjbGFzcyBPc1JlbGVhc2VEdG8oCiAgICB2YWwgaWQ6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGZhbWlseTogU3RyaW5nLAogICAgdmFsIHZlcnNpb246IFN0cmluZywKICAgIHZhbCBhcmNoOiBTdHJpbmcsCiAgICB2YWwgY29kZW5hbWU6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGVvbERhdGU6IExvY2FsRGF0ZT8gPSBudWxsLAogICAgdmFsIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlCikgewogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgZnVuIGZyb20oZW50aXR5OiBPc1JlbGVhc2UpID0gT3NSZWxlYXNlRHRvKAogICAgICAgICAgICBpZCA9IGVudGl0eS5pZD8udG9TdHJpbmcoKSwKICAgICAgICAgICAgZmFtaWx5ID0gZW50aXR5LmZhbWlseSwKICAgICAgICAgICAgdmVyc2lvbiA9IGVudGl0eS52ZXJzaW9uLAogICAgICAgICAgICBhcmNoID0gZW50aXR5LmFyY2gsCiAgICAgICAgICAgIGNvZGVuYW1lID0gZW50aXR5LmNvZGVuYW1lLAogICAgICAgICAgICBlb2xEYXRlID0gZW50aXR5LmVvbERhdGUsCiAgICAgICAgICAgIGVuYWJsZWQgPSBlbnRpdHkuZW5hYmxlZAogICAgICAgICkKICAgIH0KfQoKZGF0YSBjbGFzcyBTb2Z0d2FyZVZlcnNpb25EdG8oCiAgICB2YWwgaWQ6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHNvZnR3YXJlS2V5OiBTdHJpbmcsCiAgICB2YWwgb3NSZWxlYXNlSWQ6IFN0cmluZywKICAgIHZhbCB2ZXJzaW9uOiBTdHJpbmcsCiAgICB2YWwgbWV0aG9kOiBTdHJpbmcsCiAgICB2YWwgc291cmNlOiBTdHJpbmcsCiAgICB2YWwgcGFja2FnZU5hbWU6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHZlbmRvcjogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgbm90ZXM6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHB1Ymxpc2hlZDogQm9vbGVhbiA9IHRydWUKKQoKZGF0YSBjbGFzcyBBdWRpdExvZ0R0bygKICAgIHZhbCBpZDogU3RyaW5nLAogICAgdmFsIG9wZXJhdG9yOiBTdHJpbmcsCiAgICB2YWwgYWN0aW9uOiBTdHJpbmcsCiAgICB2YWwgdGFyZ2V0OiBTdHJpbmcsCiAgICB2YWwgYmVmb3JlSnNvbjogU3RyaW5nPywKICAgIHZhbCBhZnRlckpzb246IFN0cmluZz8sCiAgICB2YWwgdHM6IEluc3RhbnQKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gZnJvbShlbnRpdHk6IEF1ZGl0TG9nKSA9IEF1ZGl0TG9nRHRvKAogICAgICAgICAgICBpZCA9IGVudGl0eS5pZC50b1N0cmluZygpLAogICAgICAgICAgICBvcGVyYXRvciA9IGVudGl0eS5vcGVyYXRvciwKICAgICAgICAgICAgYWN0aW9uID0gZW50aXR5LmFjdGlvbiwKICAgICAgICAgICAgdGFyZ2V0ID0gZW50aXR5LnRhcmdldCwKICAgICAgICAgICAgYmVmb3JlSnNvbiA9IGVudGl0eS5iZWZvcmVKc29uLAogICAgICAgICAgICBhZnRlckpzb24gPSBlbnRpdHkuYWZ0ZXJKc29uLAogICAgICAgICAgICB0cyA9IGVudGl0eS50cwogICAgICAgICkKICAgIH0KfQoKZGF0YSBjbGFzcyBSZXNvbHZlVGVzdFJlcXVlc3QoCiAgICB2YWwgb3NGYW1pbHk6IFN0cmluZywKICAgIHZhbCBvc1ZlcnNpb246IFN0cmluZywKICAgIHZhbCBhcmNoOiBTdHJpbmcsCiAgICB2YWwgcGFja0NvZGU6IFN0cmluZywKICAgIHZhbCBvdmVycmlkZXM6IE1hcDxTdHJpbmcsIFN0cmluZz4/ID0gbnVsbAopCg==
+package dev.knoshop.server.api.dto
+
+import dev.knoshop.server.domain.entity.AuditLog
+import dev.knoshop.server.domain.entity.OsRelease
+import java.time.Instant
+import java.time.LocalDate
+
+data class ApiErrorBody(
+    val code: String,
+    val message: String,
+    val details: Map<String, Any?> = emptyMap(),
+    val traceId: String
+)
+
+data class ResolveRequestDto(
+    val osFamily: String,
+    val osVersion: String,
+    val arch: String,
+    val packCode: String,
+    val overrides: Map<String, String>? = null
+)
+
+data class ResolvedItemDto(
+    val key: String,
+    val version: String,
+    val method: String,
+    val source: String,
+    val packageName: String? = null,
+    val vendor: String? = null,
+    val alternatives: List<String> = emptyList(),
+    val notes: String? = null
+)
+
+data class ResolvedScriptDto(
+    val repo: String,
+    val ref: String,
+    val path: String,
+    val sha256: String
+)
+
+data class ResolveResponseDto(
+    val traceId: String,
+    val os: OsMatchDto,
+    val pack: PackDto,
+    val items: List<ResolvedItemDto>,
+    val script: ResolvedScriptDto,
+    val cached: Boolean = false
+)
+
+data class OsMatchDto(
+    val family: String,
+    val version: String,
+    val arch: String,
+    val matched: String,
+    val fromVersion: String? = null
+)
+
+data class PackDto(
+    val code: String,
+    val name: String,
+    val description: String? = null
+)
+
+data class PackageDto(
+    val key: String,
+    val version: String,
+    val method: String,
+    val source: String,
+    val packageName: String? = null,
+    val vendor: String? = null,
+    val published: Boolean = true
+)
+
+data class ScriptDto(
+    val repo: String,
+    val ref: String,
+    val path: String,
+    val sha256: String,
+    val publishedAt: Instant?
+)
+
+data class AdminLoginRequest(val username: String, val password: String)
+data class TokenResponse(val accessToken: String, val refreshToken: String, val expiresIn: Long)
+data class RefreshRequest(val refreshToken: String)
+
+data class OsReleaseDto(
+    val id: String? = null,
+    val family: String,
+    val version: String,
+    val arch: String,
+    val codename: String? = null,
+    val eolDate: LocalDate? = null,
+    val enabled: Boolean = true
+) {
+    companion object {
+        fun from(entity: OsRelease) = OsReleaseDto(
+            id = entity.id?.toString(),
+            family = entity.family,
+            version = entity.version,
+            arch = entity.arch,
+            codename = entity.codename,
+            eolDate = entity.eolDate,
+            enabled = entity.enabled
+        )
+    }
+}
+
+data class SoftwareVersionDto(
+    val id: String? = null,
+    val softwareKey: String,
+    val osReleaseId: String,
+    val version: String,
+    val method: String,
+    val source: String,
+    val packageName: String? = null,
+    val vendor: String? = null,
+    val notes: String? = null,
+    val published: Boolean = true
+)
+
+data class AuditLogDto(
+    val id: String,
+    val operator: String,
+    val action: String,
+    val target: String,
+    val beforeJson: String?,
+    val afterJson: String?,
+    val ts: Instant
+) {
+    companion object {
+        fun from(entity: AuditLog) = AuditLogDto(
+            id = entity.id.toString(),
+            operator = entity.operator,
+            action = entity.action,
+            target = entity.target,
+            beforeJson = entity.beforeJson,
+            afterJson = entity.afterJson,
+            ts = entity.ts
+        )
+    }
+}
+
+data class ResolveTestRequest(
+    val osFamily: String,
+    val osVersion: String,
+    val arch: String,
+    val packCode: String,
+    val overrides: Map<String, String>? = null
+)

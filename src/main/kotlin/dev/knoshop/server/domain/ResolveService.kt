@@ -1,1 +1,205 @@
-cGFja2FnZSBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluCgppbXBvcnQgY29tLmdpdGh1Yi5iZW5tYW5lcy5jYWZmZWluZS5jYWNoZS5DYWNoZQppbXBvcnQgY29tLmdpdGh1Yi5iZW5tYW5lcy5jYWZmZWluZS5jYWNoZS5DYWZmZWluZQppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmFwaS5kdG8uT3NNYXRjaER0bwppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmFwaS5kdG8uUGFja0R0bwppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmFwaS5kdG8uUmVzb2x2ZVJlcXVlc3REdG8KaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5hcGkuZHRvLlJlc29sdmVSZXNwb25zZUR0bwppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmFwaS5kdG8uUmVzb2x2ZWRJdGVtRHRvCmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuYXBpLmR0by5SZXNvbHZlZFNjcmlwdER0bwppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmRvbWFpbi5lbnRpdHkuT3NSZWxlYXNlCmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLmVudGl0eS5Tb2Z0d2FyZVZlcnNpb24KaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5kb21haW4ucmVwb3NpdG9yeS5Pc1JlbGVhc2VSZXBvc2l0b3J5CmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLnJlcG9zaXRvcnkuUGFja0l0ZW1SZXBvc2l0b3J5CmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLnJlcG9zaXRvcnkuUGFja1JlcG9zaXRvcnkKaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5kb21haW4ucmVwb3NpdG9yeS5TY3JpcHRSZXBvc2l0b3J5CmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLnJlcG9zaXRvcnkuU29mdHdhcmVWZXJzaW9uUmVwb3NpdG9yeQppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLnN1cHBvcnQuQXBpRXhjZXB0aW9uCmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuc3VwcG9ydC5FcnJvckNvZGVzCmltcG9ydCBpby5taWNyb21ldGVyLmNvcmUuaW5zdHJ1bWVudC5NZXRlclJlZ2lzdHJ5CmltcG9ydCBvcmcuc3ByaW5nZnJhbWV3b3JrLmJlYW5zLmZhY3RvcnkuYW5ub3RhdGlvbi5WYWx1ZQppbXBvcnQgb3JnLnNwcmluZ2ZyYW1ld29yay5odHRwLkh0dHBTdGF0dXMKaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsuc3RlcmVvdHlwZS5TZXJ2aWNlCmltcG9ydCBvcmcuc3ByaW5nZnJhbWV3b3JrLnRyYW5zYWN0aW9uLmFubm90YXRpb24uVHJhbnNhY3Rpb25hbAppbXBvcnQgamF2YS50aW1lLkR1cmF0aW9uCmltcG9ydCBqYXZhLnV0aWwuVVVJRAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0xvbmcKCi8qKgogKiDniYjmnKzop6PmnpDmoLjlv4PjgILljLnphY3pobrluo/kuKXmoLzpgbXlvqrop4TojIPnrKwgMTIg56ug77yaCiAqIGV4YWN0IOKGkiBmYWxsYmFjay12ZXJzaW9uIOKGkiBmYWxsYmFjay1hcmNoIOKGkiBLU0gtNDQwNO+8m+acquWPkeW4g+eahOeJiOacrOS4gOW+i+i3s+i/h+OAggogKgogKiDnvJPlrZjkvb/nlKggQ2FmZmVpbmUg5omL5bel566h55CG6ICM6Z2eIEBDYWNoZWFibGXvvIzov5nmoLflj6/ku6XlnKjlk43lupTkuK3nu5nlh7ogY2FjaGVkIOagh+iusO+8jAogKiDlubbljLrliIblkb3kuK0v5pyq5ZG95Lit6K6h5YWlIE1pY3JvbWV0ZXLvvJvlpLHmlYjlhaXlj6Pnu5/kuIDkuLogaW52YWxpZGF0ZSgp44CCCiAqLwpAU2VydmljZQpAVHJhbnNhY3Rpb25hbChyZWFkT25seSA9IHRydWUpCmNsYXNzIFJlc29sdmVTZXJ2aWNlKAogICAgcHJpdmF0ZSB2YWwgb3NSZWxlYXNlUmVwb3NpdG9yeTogT3NSZWxlYXNlUmVwb3NpdG9yeSwKICAgIHByaXZhdGUgdmFsIHNvZnR3YXJlVmVyc2lvblJlcG9zaXRvcnk6IFNvZnR3YXJlVmVyc2lvblJlcG9zaXRvcnksCiAgICBwcml2YXRlIHZhbCBwYWNrUmVwb3NpdG9yeTogUGFja1JlcG9zaXRvcnksCiAgICBwcml2YXRlIHZhbCBwYWNrSXRlbVJlcG9zaXRvcnk6IFBhY2tJdGVtUmVwb3NpdG9yeSwKICAgIHByaXZhdGUgdmFsIHNjcmlwdFJlcG9zaXRvcnk6IFNjcmlwdFJlcG9zaXRvcnksCiAgICBtZXRlclJlZ2lzdHJ5OiBNZXRlclJlZ2lzdHJ5LAogICAgQFZhbHVlKCJcJHtrbm9zaG9wLnJlc29sdmUuY2FjaGUtdHRsLW1pbnV0ZXM6NX0iKSBjYWNoZVR0bE1pbnV0ZXM6IExvbmcKKSB7CiAgICBwcml2YXRlIHZhbCBjYWNoZTogQ2FjaGU8U3RyaW5nLCBSZXNvbHZlUmVzcG9uc2VEdG8+ID0gQ2FmZmVpbmUubmV3QnVpbGRlcigpCiAgICAgICAgLm1heGltdW1TaXplKDIwMDApCiAgICAgICAgLmV4cGlyZUFmdGVyV3JpdGUoRHVyYXRpb24ub2ZNaW51dGVzKGNhY2hlVHRsTWludXRlcykpCiAgICAgICAgLmJ1aWxkKCkKCiAgICBwcml2YXRlIHZhbCBoaXRDb3VudCA9IEF0b21pY0xvbmcoKQogICAgcHJpdmF0ZSB2YWwgbWlzc0NvdW50ID0gQXRvbWljTG9uZygpCiAgICBwcml2YXRlIHZhbCBmYWxsYmFja0NvdW50ID0gQXRvbWljTG9uZygpCgogICAgaW5pdCB7CiAgICAgICAgbWV0ZXJSZWdpc3RyeS5nYXVnZSgia25zaG9wLnJlc29sdmUuY2FjaGUuaGl0cyIsIGhpdENvdW50KSB7IGl0LmdldCgpLnRvRG91YmxlKCkgfQogICAgICAgIG1ldGVyUmVnaXN0cnkuZ2F1Z2UoImtuc2hvcC5yZXNvbHZlLmNhY2hlLm1pc3NlcyIsIG1pc3NDb3VudCkgeyBpdC5nZXQoKS50b0RvdWJsZSgpIH0KICAgICAgICBtZXRlclJlZ2lzdHJ5LmdhdWdlKCJrbnNob3AucmVzb2x2ZS5mYWxsYmFja3MiLCBmYWxsYmFja0NvdW50KSB7IGl0LmdldCgpLnRvRG91YmxlKCkgfQogICAgICAgIG1ldGVyUmVnaXN0cnkuY291bnRlcigia25zaG9wLnJlc29sdmUucmVxdWVzdHMiKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIC8qKiDovbvph4/niYjmnKzmr5TovoPvvJrmlbDlrZfmrrXmjInmlbDlgLzmr5TvvIzpnZ7mlbDlrZfmrrXmjInlrZflhbjluo/vvIzmlbDlrZflsI/kuo7mlofmnKzjgIIgKi8KICAgICAgICBmdW4gY29tcGFyZVZlcnNpb25zKGE6IFN0cmluZywgYjogU3RyaW5nKTogSW50IHsKICAgICAgICAgICAgdmFsIHBhID0gYS5zcGxpdChSZWdleCgiWy5cXC1fXSIpKS5tYXAgeyBpdC5sb3dlcmNhc2UoKSB9CiAgICAgICAgICAgIHZhbCBwYiA9IGIuc3BsaXQoUmVnZXgoIlsuXFwtX10iKSkubWFwIHsgaXQubG93ZXJjYXNlKCkgfQogICAgICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBtaW5PZihwYS5zaXplLCBwYi5zaXplKSkgewogICAgICAgICAgICAgICAgdmFsIG5hID0gcGFbaV0udG9Mb25nT3JOdWxsKCkKICAgICAgICAgICAgICAgIHZhbCBuYiA9IHBiW2ldLnRvTG9uZ09yTnVsbCgpCiAgICAgICAgICAgICAgICB2YWwgYyA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgIG5hICE9IG51bGwgJiYgbmIgIT0gbnVsbCAtPiBuYS5jb21wYXJlVG8obmIpCiAgICAgICAgICAgICAgICAgICAgbmEgIT0gbnVsbCAtPiAtMQogICAgICAgICAgICAgICAgICAgIG5iICE9IG51bGwgLT4gMQogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gcGFbaV0uY29tcGFyZVRvKHBiW2ldKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGMgIT0gMCkgcmV0dXJuIGMKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gcGEuc2l6ZS5jb21wYXJlVG8ocGIuc2l6ZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlc29sdmUocmVxOiBSZXNvbHZlUmVxdWVzdER0byk6IFJlc29sdmVSZXNwb25zZUR0byB7CiAgICAgICAgdmFsIGtleSA9IGNhY2hlS2V5KHJlcSkKICAgICAgICBjYWNoZS5nZXRJZlByZXNlbnQoa2V5KT8ubGV0IHsgY2FjaGVkIC0+CiAgICAgICAgICAgIGhpdENvdW50LmluY3JlbWVudEFuZEdldCgpCiAgICAgICAgICAgIHJldHVybiBjYWNoZWQuY29weShjYWNoZWQgPSB0cnVlKQogICAgICAgIH0KICAgICAgICBtaXNzQ291bnQuaW5jcmVtZW50QW5kR2V0KCkKCiAgICAgICAgdmFsIChvcywgbWF0Y2hlZCwgZnJvbVZlcnNpb24pID0gbWF0Y2hPcyhyZXEub3NGYW1pbHksIHJlcS5vc1ZlcnNpb24sIHJlcS5hcmNoKQogICAgICAgIGlmIChtYXRjaGVkICE9ICJleGFjdCIpIGZhbGxiYWNrQ291bnQuaW5jcmVtZW50QW5kR2V0KCkKCiAgICAgICAgdmFsIHBhY2sgPSBwYWNrUmVwb3NpdG9yeS5maW5kQnlDb2RlQW5kRW5hYmxlZFRydWUocmVxLnBhY2tDb2RlKQogICAgICAgICAgICA/OiB0aHJvdyBBcGlFeGNlcHRpb24oCiAgICAgICAgICAgICAgICBIdHRwU3RhdHVzLk5PVF9GT1VORCwKICAgICAgICAgICAgICAgIEVycm9yQ29kZXMuTk9UX0ZPVU5ELAogICAgICAgICAgICAgICAgInBhY2sgbm90IGZvdW5kIG9yIGRpc2FibGVkOiAke3JlcS5wYWNrQ29kZX0iCiAgICAgICAgICAgICkKCiAgICAgICAgdmFsIHB1Ymxpc2hlZFZlcnNpb25zID0gc29mdHdhcmVWZXJzaW9uUmVwb3NpdG9yeS5maW5kQWxsQnlPc1JlbGVhc2VJZEFuZFB1Ymxpc2hlZFRydWUob3MuaWQhISkKICAgICAgICAgICAgLmdyb3VwQnkgeyBpdC5zb2Z0d2FyZS5pZCB9CgogICAgICAgIHZhbCBpdGVtcyA9IG11dGFibGVMaXN0T2Y8UmVzb2x2ZWRJdGVtRHRvPigpCiAgICAgICAgZm9yIChpdGVtIGluIHBhY2tJdGVtUmVwb3NpdG9yeS5maW5kQWxsQnlQYWNrSWRPcmRlckJ5U29ydE9yZGVyQXNjKHBhY2suaWQhISkpIHsKICAgICAgICAgICAgdmFsIHNvZnR3YXJlS2V5ID0gaXRlbS5zb2Z0d2FyZS5rZXkKICAgICAgICAgICAgdmFsIGNhbmRpZGF0ZXMgPSBwdWJsaXNoZWRWZXJzaW9uc1tpdGVtLnNvZnR3YXJlLmlkXS5vckVtcHR5KCkKICAgICAgICAgICAgdmFsIGNob3NlbiA9IHJlcS5vdmVycmlkZXM/LmdldChzb2Z0d2FyZUtleSkKICAgICAgICAgICAgICAgID8ubGV0IHsgdiAtPiBjYW5kaWRhdGVzLmZpcnN0T3JOdWxsIHsgaXQudmVyc2lvbiA9PSB2IH0gfQogICAgICAgICAgICAgICAgPzogaXRlbS5kZWZhdWx0VmVyc2lvbgogICAgICAgICAgICAgICAgICAgID8ubGV0IHsgdiAtPiBjYW5kaWRhdGVzLmZpcnN0T3JOdWxsIHsgaXQudmVyc2lvbiA9PSB2IH0gfQogICAgICAgICAgICAgICAgPzogY2FuZGlkYXRlcy5zb3J0ZWRXaXRoIHsgYSwgYiAtPiBjb21wYXJlVmVyc2lvbnMoYS52ZXJzaW9uLCBiLnZlcnNpb24pIH0ubGFzdE9yTnVsbCgpCgogICAgICAgICAgICBpZiAoY2hvc2VuID09IG51bGwpIHsKICAgICAgICAgICAgICAgIGlmIChpdGVtLnJlcXVpcmVkKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgQXBpRXhjZXB0aW9uKAogICAgICAgICAgICAgICAgICAgICAgICBIdHRwU3RhdHVzLk5PVF9GT1VORCwKICAgICAgICAgICAgICAgICAgICAgICAgRXJyb3JDb2Rlcy5VTlNVUFBPUlRFRF9PUywKICAgICAgICAgICAgICAgICAgICAgICAgIm5vIHB1Ymxpc2hlZCB2ZXJzaW9uIGZvciByZXF1aXJlZCBzb2Z0d2FyZTogJHNvZnR3YXJlS2V5IiwKICAgICAgICAgICAgICAgICAgICAgICAgbWFwT2YoIm9zUmVsZWFzZUlkIiB0byBvcy5pZCwgInBhY2siIHRvIHJlcS5wYWNrQ29kZSkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICB9CgogICAgICAgICAgICB2YWwgYWx0ZXJuYXRpdmVzID0gKGl0ZW0uYWx0ZXJuYXRpdmVzQ3N2CiAgICAgICAgICAgICAgICA/LnNwbGl0KCIsIikKICAgICAgICAgICAgICAgID8ubWFwIHsgaXQudHJpbSgpIH0KICAgICAgICAgICAgICAgID8uZmlsdGVyIHsgaXQuaXNOb3RFbXB0eSgpIH0KICAgICAgICAgICAgICAgID86IGVtcHR5TGlzdCgpKSArIGNhbmRpZGF0ZXMubWFwIHsgaXQudmVyc2lvbiB9CiAgICAgICAgICAgIGl0ZW1zICs9IGNob3Nlbi50b0R0byhhbHRlcm5hdGl2ZXMuZGlzdGluY3QoKS5zb3J0ZWRXaXRoKDo6Y29tcGFyZVZlcnNpb25zKSkKICAgICAgICB9CgogICAgICAgIHZhbCBzY3JpcHQgPSBzY3JpcHRSZXBvc2l0b3J5LmZpbmRGaXJzdEJ5UGFja0lkQW5kUHVibGlzaGVkQXROb3ROdWxsT3JkZXJCeVB1Ymxpc2hlZEF0RGVzYyhwYWNrLmlkKQogICAgICAgICAgICA/OiB0aHJvdyBBcGlFeGNlcHRpb24oCiAgICAgICAgICAgICAgICBIdHRwU3RhdHVzLk5PVF9GT1VORCwKICAgICAgICAgICAgICAgIEVycm9yQ29kZXMuTk9UX0ZPVU5ELAogICAgICAgICAgICAgICAgIm5vIHB1Ymxpc2hlZCBzY3JpcHQgZm9yIHBhY2s6ICR7cmVxLnBhY2tDb2RlfSIKICAgICAgICAgICAgKQoKICAgICAgICB2YWwgcmVzcG9uc2UgPSBSZXNvbHZlUmVzcG9uc2VEdG8oCiAgICAgICAgICAgIHRyYWNlSWQgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpLAogICAgICAgICAgICBvcyA9IE9zTWF0Y2hEdG8ob3MuZmFtaWx5LCByZXEub3NWZXJzaW9uLCByZXEuYXJjaCwgbWF0Y2hlZCwgZnJvbVZlcnNpb24pLAogICAgICAgICAgICBwYWNrID0gUGFja0R0byhwYWNrLmNvZGUsIHBhY2submFtZSwgcGFjay5kZXNjcmlwdGlvbiksCiAgICAgICAgICAgIGl0ZW1zID0gaXRlbXMsCiAgICAgICAgICAgIHNjcmlwdCA9IFJlc29sdmVkU2NyaXB0RHRvKHNjcmlwdC5yZXBvLCBzY3JpcHQucmVmLCBzY3JpcHQucGF0aCwgc2NyaXB0LnNoYTI1NiksCiAgICAgICAgICAgIGNhY2hlZCA9IGZhbHNlCiAgICAgICAgKQogICAgICAgIGNhY2hlLnB1dChrZXksIHJlc3BvbnNlKQogICAgICAgIHJldHVybiByZXNwb25zZQogICAgfQoKICAgIGZ1biBpbnZhbGlkYXRlKCkgewogICAgICAgIGNhY2hlLmludmFsaWRhdGVBbGwoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNhY2hlS2V5KHJlcTogUmVzb2x2ZVJlcXVlc3REdG8pOiBTdHJpbmcgPSBsaXN0T2YoCiAgICAgICAgcmVxLm9zRmFtaWx5Lmxvd2VyY2FzZSgpLAogICAgICAgIHJlcS5vc1ZlcnNpb24sCiAgICAgICAgcmVxLmFyY2gubG93ZXJjYXNlKCksCiAgICAgICAgcmVxLnBhY2tDb2RlLmxvd2VyY2FzZSgpLAogICAgICAgIHJlcS5vdmVycmlkZXM/LmVudHJpZXM/LnNvcnRlZEJ5IHsgaXQua2V5IH0/LmpvaW5Ub1N0cmluZygiLCIpIHsgIiR7aXQua2V5fT0ke2l0LnZhbHVlfSIgfSA/OiAiIgogICAgKS5qb2luVG9TdHJpbmcoInwiKQoKICAgIGZ1biBtYXRjaE9zUmVsZWFzZShmYW1pbHk6IFN0cmluZywgdmVyc2lvbjogU3RyaW5nLCBhcmNoOiBTdHJpbmcpOiBUcmlwbGU8T3NSZWxlYXNlLCBTdHJpbmcsIFN0cmluZz8+ID0KICAgICAgICBtYXRjaE9zKGZhbWlseSwgdmVyc2lvbiwgYXJjaCkKCiAgICBwcml2YXRlIGZ1biBtYXRjaE9zKGZhbWlseTogU3RyaW5nLCB2ZXJzaW9uOiBTdHJpbmcsIGFyY2g6IFN0cmluZyk6IFRyaXBsZTxPc1JlbGVhc2UsIFN0cmluZywgU3RyaW5nPz4gewogICAgICAgIG9zUmVsZWFzZVJlcG9zaXRvcnkuZmluZEJ5RmFtaWx5QW5kVmVyc2lvbkFuZEFyY2hBbmRFbmFibGVkVHJ1ZShmYW1pbHksIHZlcnNpb24sIGFyY2gpPy5sZXQgewogICAgICAgICAgICByZXR1cm4gVHJpcGxlKGl0LCAiZXhhY3QiLCBudWxsKQogICAgICAgIH0KCiAgICAgICAgb3NSZWxlYXNlUmVwb3NpdG9yeS5maW5kQnlGYW1pbHlBbmRBcmNoQW5kRW5hYmxlZFRydWUoZmFtaWx5LCBhcmNoKQogICAgICAgICAgICAuZmlsdGVyIHsgY29tcGFyZVZlcnNpb25zKGl0LnZlcnNpb24sIHZlcnNpb24pIDw9IDAgfQogICAgICAgICAgICAuc29ydGVkV2l0aCB7IGEsIGIgLT4gY29tcGFyZVZlcnNpb25zKGEudmVyc2lvbiwgYi52ZXJzaW9uKSB9CiAgICAgICAgICAgIC5sYXN0T3JOdWxsKCkKICAgICAgICAgICAgPy5sZXQgeyByZXR1cm4gVHJpcGxlKGl0LCAiZmFsbGJhY2stdmVyc2lvbiIsIGl0LnZlcnNpb24pIH0KCiAgICAgICAgb3NSZWxlYXNlUmVwb3NpdG9yeS5maW5kQnlGYW1pbHlBbmRBcmNoQW5kRW5hYmxlZFRydWUoZmFtaWx5LCAiYW55IikKICAgICAgICAgICAgLmZpbHRlciB7IGNvbXBhcmVWZXJzaW9ucyhpdC52ZXJzaW9uLCB2ZXJzaW9uKSA8PSAwIH0KICAgICAgICAgICAgLnNvcnRlZFdpdGggeyBhLCBiIC0+IGNvbXBhcmVWZXJzaW9ucyhhLnZlcnNpb24sIGIudmVyc2lvbikgfQogICAgICAgICAgICAubGFzdE9yTnVsbCgpCiAgICAgICAgICAgID8ubGV0IHsgcmV0dXJuIFRyaXBsZShpdCwgImZhbGxiYWNrLWFyY2giLCBpdC52ZXJzaW9uKSB9CgogICAgICAgIHZhbCBhdmFpbGFibGUgPSBvc1JlbGVhc2VSZXBvc2l0b3J5LmZpbmRCeUZhbWlseUFuZEVuYWJsZWRUcnVlKGZhbWlseSkKICAgICAgICAgICAgLm1hcCB7ICIke2l0LnZlcnNpb259LyR7aXQuYXJjaH0iIH0KICAgICAgICB0aHJvdyBBcGlFeGNlcHRpb24oCiAgICAgICAgICAgIEh0dHBTdGF0dXMuTk9UX0ZPVU5ELAogICAgICAgICAgICBFcnJvckNvZGVzLlVOU1VQUE9SVEVEX09TLAogICAgICAgICAgICAidW5zdXBwb3J0ZWQgT1MgcmVsZWFzZSIsCiAgICAgICAgICAgIG1hcE9mKCJmYW1pbHkiIHRvIGZhbWlseSwgInZlcnNpb24iIHRvIHZlcnNpb24sICJhcmNoIiB0byBhcmNoLCAiYXZhaWxhYmxlIiB0byBhdmFpbGFibGUpCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIFNvZnR3YXJlVmVyc2lvbi50b0R0byhhbHRlcm5hdGl2ZXM6IExpc3Q8U3RyaW5nPikgPSBSZXNvbHZlZEl0ZW1EdG8oCiAgICAgICAga2V5ID0gc29mdHdhcmUua2V5LAogICAgICAgIHZlcnNpb24gPSB2ZXJzaW9uLAogICAgICAgIG1ldGhvZCA9IG1ldGhvZCwKICAgICAgICBzb3VyY2UgPSBzb3VyY2UsCiAgICAgICAgcGFja2FnZU5hbWUgPSBwYWNrYWdlTmFtZSwKICAgICAgICB2ZW5kb3IgPSB2ZW5kb3IsCiAgICAgICAgYWx0ZXJuYXRpdmVzID0gYWx0ZXJuYXRpdmVzLAogICAgICAgIG5vdGVzID0gbm90ZXMKICAgICkKfQo=
+package dev.knoshop.server.domain
+
+import com.github.benmanes.caffeine.cache.Cache
+import com.github.benmanes.caffeine.cache.Caffeine
+import dev.knoshop.server.api.dto.OsMatchDto
+import dev.knoshop.server.api.dto.PackDto
+import dev.knoshop.server.api.dto.ResolveRequestDto
+import dev.knoshop.server.api.dto.ResolveResponseDto
+import dev.knoshop.server.api.dto.ResolvedItemDto
+import dev.knoshop.server.api.dto.ResolvedScriptDto
+import dev.knoshop.server.domain.entity.OsRelease
+import dev.knoshop.server.domain.entity.SoftwareVersion
+import dev.knoshop.server.domain.repository.OsReleaseRepository
+import dev.knoshop.server.domain.repository.PackItemRepository
+import dev.knoshop.server.domain.repository.PackRepository
+import dev.knoshop.server.domain.repository.ScriptRepository
+import dev.knoshop.server.domain.repository.SoftwareVersionRepository
+import dev.knoshop.server.support.ApiException
+import dev.knoshop.server.support.ErrorCodes
+import io.micrometer.core.instrument.MeterRegistry
+import org.springframework.beans.factory.annotation.Value
+import org.springframework.http.HttpStatus
+import org.springframework.stereotype.Service
+import org.springframework.transaction.annotation.Transactional
+import java.time.Duration
+import java.util.UUID
+import java.util.concurrent.atomic.AtomicLong
+
+/**
+ * 版本解析核心。匹配顺序严格遵循规范第 12 章：
+ * exact → fallback-version → fallback-arch → KSH-4404；未发布的版本一律跳过。
+ *
+ * 缓存使用 Caffeine 手工管理而非 @Cacheable，这样可以在响应中给出 cached 标记，
+ * 并区分命中/未命中计入 Micrometer；失效入口统一为 invalidate()。
+ */
+@Service
+@Transactional(readOnly = true)
+class ResolveService(
+    private val osReleaseRepository: OsReleaseRepository,
+    private val softwareVersionRepository: SoftwareVersionRepository,
+    private val packRepository: PackRepository,
+    private val packItemRepository: PackItemRepository,
+    private val scriptRepository: ScriptRepository,
+    meterRegistry: MeterRegistry,
+    @Value("\${knoshop.resolve.cache-ttl-minutes:5}") cacheTtlMinutes: Long
+) {
+    private val cache: Cache<String, ResolveResponseDto> = Caffeine.newBuilder()
+        .maximumSize(2000)
+        .expireAfterWrite(Duration.ofMinutes(cacheTtlMinutes))
+        .build()
+
+    private val hitCount = AtomicLong()
+    private val missCount = AtomicLong()
+    private val fallbackCount = AtomicLong()
+
+    init {
+        meterRegistry.gauge("knshop.resolve.cache.hits", hitCount) { it.get().toDouble() }
+        meterRegistry.gauge("knshop.resolve.cache.misses", missCount) { it.get().toDouble() }
+        meterRegistry.gauge("knshop.resolve.fallbacks", fallbackCount) { it.get().toDouble() }
+        meterRegistry.counter("knshop.resolve.requests")
+    }
+
+    companion object {
+        /** 轻量版本比较：数字段按数值比，非数字段按字典序，数字小于文本。 */
+        fun compareVersions(a: String, b: String): Int {
+            val pa = a.split(Regex("[.\\-_]")).map { it.lowercase() }
+            val pb = b.split(Regex("[.\\-_]")).map { it.lowercase() }
+            for (i in 0 until minOf(pa.size, pb.size)) {
+                val na = pa[i].toLongOrNull()
+                val nb = pb[i].toLongOrNull()
+                val c = when {
+                    na != null && nb != null -> na.compareTo(nb)
+                    na != null -> -1
+                    nb != null -> 1
+                    else -> pa[i].compareTo(pb[i])
+                }
+                if (c != 0) return c
+            }
+            return pa.size.compareTo(pb.size)
+        }
+    }
+
+    fun resolve(req: ResolveRequestDto): ResolveResponseDto {
+        val key = cacheKey(req)
+        cache.getIfPresent(key)?.let { cached ->
+            hitCount.incrementAndGet()
+            return cached.copy(cached = true)
+        }
+        missCount.incrementAndGet()
+
+        val (os, matched, fromVersion) = matchOs(req.osFamily, req.osVersion, req.arch)
+        if (matched != "exact") fallbackCount.incrementAndGet()
+
+        val pack = packRepository.findByCodeAndEnabledTrue(req.packCode)
+            ?: throw ApiException(
+                HttpStatus.NOT_FOUND,
+                ErrorCodes.NOT_FOUND,
+                "pack not found or disabled: ${req.packCode}"
+            )
+
+        val publishedVersions = softwareVersionRepository.findAllByOsReleaseIdAndPublishedTrue(os.id!!)
+            .groupBy { it.software.id }
+
+        val items = mutableListOf<ResolvedItemDto>()
+        for (item in packItemRepository.findAllByPackIdOrderBySortOrderAsc(pack.id!!)) {
+            val softwareKey = item.software.key
+            val candidates = publishedVersions[item.software.id].orEmpty()
+            val chosen = req.overrides?.get(softwareKey)
+                ?.let { v -> candidates.firstOrNull { it.version == v } }
+                ?: item.defaultVersion
+                    ?.let { v -> candidates.firstOrNull { it.version == v } }
+                ?: candidates.sortedWith { a, b -> compareVersions(a.version, b.version) }.lastOrNull()
+
+            if (chosen == null) {
+                if (item.required) {
+                    throw ApiException(
+                        HttpStatus.NOT_FOUND,
+                        ErrorCodes.UNSUPPORTED_OS,
+                        "no published version for required software: $softwareKey",
+                        mapOf("osReleaseId" to os.id, "pack" to req.packCode)
+                    )
+                }
+                continue
+            }
+
+            val alternatives = (item.alternativesCsv
+                ?.split(",")
+                ?.map { it.trim() }
+                ?.filter { it.isNotEmpty() }
+                ?: emptyList()) + candidates.map { it.version }
+            items += chosen.toDto(alternatives.distinct().sortedWith(::compareVersions))
+        }
+
+        val script = scriptRepository.findFirstByPackIdAndPublishedAtNotNullOrderByPublishedAtDesc(pack.id)
+            ?: throw ApiException(
+                HttpStatus.NOT_FOUND,
+                ErrorCodes.NOT_FOUND,
+                "no published script for pack: ${req.packCode}"
+            )
+
+        val response = ResolveResponseDto(
+            traceId = UUID.randomUUID().toString(),
+            os = OsMatchDto(os.family, req.osVersion, req.arch, matched, fromVersion),
+            pack = PackDto(pack.code, pack.name, pack.description),
+            items = items,
+            script = ResolvedScriptDto(script.repo, script.ref, script.path, script.sha256),
+            cached = false
+        )
+        cache.put(key, response)
+        return response
+    }
+
+    fun invalidate() {
+        cache.invalidateAll()
+    }
+
+    private fun cacheKey(req: ResolveRequestDto): String = listOf(
+        req.osFamily.lowercase(),
+        req.osVersion,
+        req.arch.lowercase(),
+        req.packCode.lowercase(),
+        req.overrides?.entries?.sortedBy { it.key }?.joinToString(",") { "${it.key}=${it.value}" } ?: ""
+    ).joinToString("|")
+
+    fun matchOsRelease(family: String, version: String, arch: String): Triple<OsRelease, String, String?> =
+        matchOs(family, version, arch)
+
+    private fun matchOs(family: String, version: String, arch: String): Triple<OsRelease, String, String?> {
+        osReleaseRepository.findByFamilyAndVersionAndArchAndEnabledTrue(family, version, arch)?.let {
+            return Triple(it, "exact", null)
+        }
+
+        osReleaseRepository.findByFamilyAndArchAndEnabledTrue(family, arch)
+            .filter { compareVersions(it.version, version) <= 0 }
+            .sortedWith { a, b -> compareVersions(a.version, b.version) }
+            .lastOrNull()
+            ?.let { return Triple(it, "fallback-version", it.version) }
+
+        osReleaseRepository.findByFamilyAndArchAndEnabledTrue(family, "any")
+            .filter { compareVersions(it.version, version) <= 0 }
+            .sortedWith { a, b -> compareVersions(a.version, b.version) }
+            .lastOrNull()
+            ?.let { return Triple(it, "fallback-arch", it.version) }
+
+        val available = osReleaseRepository.findByFamilyAndEnabledTrue(family)
+            .map { "${it.version}/${it.arch}" }
+        throw ApiException(
+            HttpStatus.NOT_FOUND,
+            ErrorCodes.UNSUPPORTED_OS,
+            "unsupported OS release",
+            mapOf("family" to family, "version" to version, "arch" to arch, "available" to available)
+        )
+    }
+
+    private fun SoftwareVersion.toDto(alternatives: List<String>) = ResolvedItemDto(
+        key = software.key,
+        version = version,
+        method = method,
+        source = source,
+        packageName = packageName,
+        vendor = vendor,
+        alternatives = alternatives,
+        notes = notes
+    )
+}

@@ -1,1 +1,332 @@
-cGFja2FnZSBkZXYua25vc2hvcC5zZXJ2ZXIuYXBpCgppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmFwaS5kdG8uQWRtaW5Mb2dpblJlcXVlc3QKaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5hcGkuZHRvLkF1ZGl0TG9nRHRvCmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuYXBpLmR0by5Pc1JlbGVhc2VEdG8KaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5hcGkuZHRvLlJlZnJlc2hSZXF1ZXN0CmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuYXBpLmR0by5SZXNvbHZlUmVxdWVzdER0bwppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmFwaS5kdG8uUmVzb2x2ZVRlc3RSZXF1ZXN0CmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuYXBpLmR0by5Tb2Z0d2FyZVZlcnNpb25EdG8KaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5hcGkuZHRvLlRva2VuUmVzcG9uc2UKaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5kb21haW4uUmVzb2x2ZVNlcnZpY2UKaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5kb21haW4uZW50aXR5Lk9zUmVsZWFzZQppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmRvbWFpbi5lbnRpdHkuUGFjawppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmRvbWFpbi5lbnRpdHkuU2NyaXB0CmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLmVudGl0eS5Tb2Z0d2FyZQppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmRvbWFpbi5lbnRpdHkuU29mdHdhcmVWZXJzaW9uCmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLnJlcG9zaXRvcnkuQXVkaXRMb2dSZXBvc2l0b3J5CmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLnJlcG9zaXRvcnkuT3NSZWxlYXNlUmVwb3NpdG9yeQppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmRvbWFpbi5yZXBvc2l0b3J5LlBhY2tSZXBvc2l0b3J5CmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLnJlcG9zaXRvcnkuU2NyaXB0UmVwb3NpdG9yeQppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmRvbWFpbi5yZXBvc2l0b3J5LlNvZnR3YXJlUmVwb3NpdG9yeQppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmRvbWFpbi5yZXBvc2l0b3J5LlNvZnR3YXJlVmVyc2lvblJlcG9zaXRvcnkKaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5pbmZyYS5BdWRpdFNlcnZpY2UKaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5pbmZyYS5zZWN1cml0eS5Kd3RTZXJ2aWNlCmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuc3VwcG9ydC5BcGlFeGNlcHRpb24KaW1wb3J0IGRldi5rbm9zaG9wLnNlcnZlci5zdXBwb3J0LkVycm9yQ29kZXMKaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsuYmVhbnMuZmFjdG9yeS5hbm5vdGF0aW9uLlZhbHVlCmltcG9ydCBvcmcuc3ByaW5nZnJhbWV3b3JrLmRhdGEuZG9tYWluLlBhZ2VSZXF1ZXN0CmltcG9ydCBvcmcuc3ByaW5nZnJhbWV3b3JrLmh0dHAuSHR0cFN0YXR1cwppbXBvcnQgb3JnLnNwcmluZ2ZyYW1ld29yay5zZWN1cml0eS5jcnlwdG8ucGFzc3dvcmQuUGFzc3dvcmRFbmNvZGVyCmltcG9ydCBvcmcuc3ByaW5nZnJhbWV3b3JrLnRyYW5zYWN0aW9uLmFubm90YXRpb24uVHJhbnNhY3Rpb25hbAppbXBvcnQgb3JnLnNwcmluZ2ZyYW1ld29yay53ZWIuYmluZC5hbm5vdGF0aW9uLkRlbGV0ZU1hcHBpbmcKaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsud2ViLmJpbmQuYW5ub3RhdGlvbi5HZXRNYXBwaW5nCmltcG9ydCBvcmcuc3ByaW5nZnJhbWV3b3JrLndlYi5iaW5kLmFubm90YXRpb24uUGF0aFZhcmlhYmxlCmltcG9ydCBvcmcuc3ByaW5nZnJhbWV3b3JrLndlYi5iaW5kLmFubm90YXRpb24uUG9zdE1hcHBpbmcKaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsud2ViLmJpbmQuYW5ub3RhdGlvbi5QdXRNYXBwaW5nCmltcG9ydCBvcmcuc3ByaW5nZnJhbWV3b3JrLndlYi5iaW5kLmFubm90YXRpb24uUmVxdWVzdEJvZHkKaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsud2ViLmJpbmQuYW5ub3RhdGlvbi5SZXF1ZXN0SGVhZGVyCmltcG9ydCBvcmcuc3ByaW5nZnJhbWV3b3JrLndlYi5iaW5kLmFubm90YXRpb24uUmVxdWVzdE1hcHBpbmcKaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsud2ViLmJpbmQuYW5ub3RhdGlvbi5SZXF1ZXN0UGFyYW0KaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsud2ViLmJpbmQuYW5ub3RhdGlvbi5SZXN0Q29udHJvbGxlcgppbXBvcnQgamF2YS50aW1lLkluc3RhbnQKaW1wb3J0IGphdmEudGltZS5Mb2NhbERhdGUKaW1wb3J0IGphdmEudXRpbC5VVUlECgpAUmVzdENvbnRyb2xsZXIKQFJlcXVlc3RNYXBwaW5nKCIvYXBpL3YxL2FkbWluIikKY2xhc3MgQWRtaW5Db250cm9sbGVyKAogICAgcHJpdmF0ZSB2YWwgb3NSZWxlYXNlUmVwb3NpdG9yeTogT3NSZWxlYXNlUmVwb3NpdG9yeSwKICAgIHByaXZhdGUgdmFsIHNvZnR3YXJlUmVwb3NpdG9yeTogU29mdHdhcmVSZXBvc2l0b3J5LAogICAgcHJpdmF0ZSB2YWwgc29mdHdhcmVWZXJzaW9uUmVwb3NpdG9yeTogU29mdHdhcmVWZXJzaW9uUmVwb3NpdG9yeSwKICAgIHByaXZhdGUgdmFsIHBhY2tSZXBvc2l0b3J5OiBQYWNrUmVwb3NpdG9yeSwKICAgIHByaXZhdGUgdmFsIHNjcmlwdFJlcG9zaXRvcnk6IFNjcmlwdFJlcG9zaXRvcnksCiAgICBwcml2YXRlIHZhbCBhdWRpdExvZ1JlcG9zaXRvcnk6IEF1ZGl0TG9nUmVwb3NpdG9yeSwKICAgIHByaXZhdGUgdmFsIHJlc29sdmVTZXJ2aWNlOiBSZXNvbHZlU2VydmljZSwKICAgIHByaXZhdGUgdmFsIGF1ZGl0U2VydmljZTogQXVkaXRTZXJ2aWNlLAogICAgcHJpdmF0ZSB2YWwgand0U2VydmljZTogSnd0U2VydmljZSwKICAgIHByaXZhdGUgdmFsIHBhc3N3b3JkRW5jb2RlcjogUGFzc3dvcmRFbmNvZGVyLAogICAgQFZhbHVlKCJcJHtrbm9zaG9wLmFkbWluLmJvb3RzdHJhcC11c2VybmFtZTphZG1pbn0iKSBwcml2YXRlIHZhbCBib290c3RyYXBVc2VyOiBTdHJpbmcsCiAgICBAVmFsdWUoIlwke2tub3Nob3AuYWRtaW4uYm9vdHN0cmFwLXBhc3N3b3JkfSIpIHByaXZhdGUgdmFsIGJvb3RzdHJhcFBhc3N3b3JkOiBTdHJpbmcKKSB7CiAgICAvKiog5piO5paH5LuF55So5LqO6aaW5qyh5ZCv5Yqo5rOo5YWl77yb6L+b5YWl5YaF5a2Y5ZCO56uL5Y2z55SoIEJDcnlwdChjb3N0PTEyKSDmlaPliJfvvIzkuI3okL3lupPjgIHkuI3lm57mmL7jgIIgKi8KICAgIHByaXZhdGUgdmFsIGJvb3RzdHJhcEhhc2g6IFN0cmluZyA9CiAgICAgICAgaWYgKGJvb3RzdHJhcFBhc3N3b3JkLnN0YXJ0c1dpdGgoIlwkMiIpKSBib290c3RyYXBQYXNzd29yZCBlbHNlIHBhc3N3b3JkRW5jb2Rlci5lbmNvZGUoYm9vdHN0cmFwUGFzc3dvcmQpCgogICAgQFBvc3RNYXBwaW5nKCIvYXV0aC9sb2dpbiIpCiAgICBmdW4gbG9naW4oQFJlcXVlc3RCb2R5IGJvZHk6IEFkbWluTG9naW5SZXF1ZXN0KTogVG9rZW5SZXNwb25zZSB7CiAgICAgICAgdmFsIHVzZXJNYXRjaGVzID0gYm9keS51c2VybmFtZSA9PSBib290c3RyYXBVc2VyCiAgICAgICAgdmFsIHBhc3N3b3JkTWF0Y2hlcyA9IHBhc3N3b3JkRW5jb2Rlci5tYXRjaGVzKGJvZHkucGFzc3dvcmQsIGJvb3RzdHJhcEhhc2gpCiAgICAgICAgaWYgKCF1c2VyTWF0Y2hlcyB8fCAhcGFzc3dvcmRNYXRjaGVzKSB7CiAgICAgICAgICAgIHRocm93IEFwaUV4Y2VwdGlvbihIdHRwU3RhdHVzLlVOQVVUSE9SSVpFRCwgRXJyb3JDb2Rlcy5VTkFVVEhPUklaRUQsICJpbnZhbGlkIGNyZWRlbnRpYWxzIikKICAgICAgICB9CiAgICAgICAgdmFsIHBhaXIgPSBqd3RTZXJ2aWNlLmlzc3VlKGJvZHkudXNlcm5hbWUpCiAgICAgICAgYXVkaXRTZXJ2aWNlLnJlY29yZChib2R5LnVzZXJuYW1lLCAibG9naW4iLCAiYWRtaW4iLCBhZnRlciA9IG1hcE9mKCJ1c2VybmFtZSIgdG8gYm9keS51c2VybmFtZSkpCiAgICAgICAgcmV0dXJuIFRva2VuUmVzcG9uc2UocGFpci5hY2Nlc3NUb2tlbiwgcGFpci5yZWZyZXNoVG9rZW4sIHBhaXIuZXhwaXJlc0luKQogICAgfQoKICAgIEBQb3N0TWFwcGluZygiL2F1dGgvcmVmcmVzaCIpCiAgICBmdW4gcmVmcmVzaChAUmVxdWVzdEJvZHkgYm9keTogUmVmcmVzaFJlcXVlc3QpOiBUb2tlblJlc3BvbnNlIHsKICAgICAgICB2YWwgdXNlcm5hbWUgPSBqd3RTZXJ2aWNlLnZhbGlkYXRlUmVmcmVzaChib2R5LnJlZnJlc2hUb2tlbikKICAgICAgICAgICAgPzogdGhyb3cgQXBpRXhjZXB0aW9uKEh0dHBTdGF0dXMuVU5BVVRIT1JJWkVELCBFcnJvckNvZGVzLlVOQVVUSE9SSVpFRCwgImludmFsaWQgcmVmcmVzaCB0b2tlbiIpCiAgICAgICAgdmFsIHBhaXIgPSBqd3RTZXJ2aWNlLmlzc3VlKHVzZXJuYW1lKQogICAgICAgIHJldHVybiBUb2tlblJlc3BvbnNlKHBhaXIuYWNjZXNzVG9rZW4sIHBhaXIucmVmcmVzaFRva2VuLCBwYWlyLmV4cGlyZXNJbikKICAgIH0KCiAgICBAR2V0TWFwcGluZygiL29zLXJlbGVhc2VzIikKICAgIGZ1biBvc1JlbGVhc2VzKCk6IExpc3Q8T3NSZWxlYXNlRHRvPiA9CiAgICAgICAgb3NSZWxlYXNlUmVwb3NpdG9yeS5maW5kQWxsKCkubWFwIHsgT3NSZWxlYXNlRHRvLmZyb20oaXQpIH0KCiAgICBAUG9zdE1hcHBpbmcoIi9vcy1yZWxlYXNlcyIpCiAgICBAVHJhbnNhY3Rpb25hbAogICAgZnVuIGNyZWF0ZU9zUmVsZWFzZSgKICAgICAgICBAUmVxdWVzdEhlYWRlcih2YWx1ZSA9ICJYLU9wZXJhdG9yIiwgZGVmYXVsdFZhbHVlID0gImFkbWluIikgb3BlcmF0b3I6IFN0cmluZywKICAgICAgICBAUmVxdWVzdEJvZHkgYm9keTogT3NSZWxlYXNlRHRvCiAgICApOiBPc1JlbGVhc2VEdG8gewogICAgICAgIHZhbCBlbnRpdHkgPSBvc1JlbGVhc2VSZXBvc2l0b3J5LnNhdmUoCiAgICAgICAgICAgIE9zUmVsZWFzZSgKICAgICAgICAgICAgICAgIGlkID0gVVVJRC5yYW5kb21VVUlEKCksCiAgICAgICAgICAgICAgICBmYW1pbHkgPSBib2R5LmZhbWlseSwKICAgICAgICAgICAgICAgIHZlcnNpb24gPSBib2R5LnZlcnNpb24sCiAgICAgICAgICAgICAgICBhcmNoID0gYm9keS5hcmNoLAogICAgICAgICAgICAgICAgY29kZW5hbWUgPSBib2R5LmNvZGVuYW1lLAogICAgICAgICAgICAgICAgZW9sRGF0ZSA9IGJvZHkuZW9sRGF0ZSwKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBib2R5LmVuYWJsZWQsCiAgICAgICAgICAgICAgICBjcmVhdGVkQXQgPSBJbnN0YW50Lm5vdygpLAogICAgICAgICAgICAgICAgdXBkYXRlZEF0ID0gSW5zdGFudC5ub3coKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFmdGVyV3JpdGUob3BlcmF0b3IsICJjcmVhdGUtb3MtcmVsZWFzZSIsICJvc19yZWxlYXNlLyR7ZW50aXR5LmlkfSIsIGJvZHkpCiAgICAgICAgcmV0dXJuIE9zUmVsZWFzZUR0by5mcm9tKGVudGl0eSkKICAgIH0KCiAgICBAUHV0TWFwcGluZygiL29zLXJlbGVhc2VzL3tpZH0iKQogICAgQFRyYW5zYWN0aW9uYWwKICAgIGZ1biB1cGRhdGVPc1JlbGVhc2UoCiAgICAgICAgQFBhdGhWYXJpYWJsZSBpZDogVVVJRCwKICAgICAgICBAUmVxdWVzdEhlYWRlcih2YWx1ZSA9ICJYLU9wZXJhdG9yIiwgZGVmYXVsdFZhbHVlID0gImFkbWluIikgb3BlcmF0b3I6IFN0cmluZywKICAgICAgICBAUmVxdWVzdEJvZHkgYm9keTogT3NSZWxlYXNlRHRvCiAgICApOiBPc1JlbGVhc2VEdG8gewogICAgICAgIHZhbCBlbnRpdHkgPSBvc1JlbGVhc2VSZXBvc2l0b3J5LmZpbmRCeUlkKGlkKQogICAgICAgICAgICAub3JFbHNlVGhyb3cgeyBBcGlFeGNlcHRpb24oSHR0cFN0YXR1cy5OT1RfRk9VTkQsIEVycm9yQ29kZXMuTk9UX0ZPVU5ELCAib3MgcmVsZWFzZSBub3QgZm91bmQiKSB9CiAgICAgICAgdmFsIGJlZm9yZSA9IE9zUmVsZWFzZUR0by5mcm9tKGVudGl0eSkKICAgICAgICBlbnRpdHkuZmFtaWx5ID0gYm9keS5mYW1pbHkKICAgICAgICBlbnRpdHkudmVyc2lvbiA9IGJvZHkudmVyc2lvbgogICAgICAgIGVudGl0eS5hcmNoID0gYm9keS5hcmNoCiAgICAgICAgZW50aXR5LmNvZGVuYW1lID0gYm9keS5jb2RlbmFtZQogICAgICAgIGVudGl0eS5lb2xEYXRlID0gYm9keS5lb2xEYXRlCiAgICAgICAgZW50aXR5LmVuYWJsZWQgPSBib2R5LmVuYWJsZWQKICAgICAgICBlbnRpdHkudXBkYXRlZEF0ID0gSW5zdGFudC5ub3coKQogICAgICAgIGFmdGVyV3JpdGUob3BlcmF0b3IsICJ1cGRhdGUtb3MtcmVsZWFzZSIsICJvc19yZWxlYXNlLyRpZCIsIGJlZm9yZSwgYm9keSkKICAgICAgICByZXR1cm4gT3NSZWxlYXNlRHRvLmZyb20oZW50aXR5KQogICAgfQoKICAgIEBEZWxldGVNYXBwaW5nKCIvb3MtcmVsZWFzZXMve2lkfSIpCiAgICBAVHJhbnNhY3Rpb25hbAogICAgZnVuIGRlbGV0ZU9zUmVsZWFzZSgKICAgICAgICBAUGF0aFZhcmlhYmxlIGlkOiBVVUlELAogICAgICAgIEBSZXF1ZXN0SGVhZGVyKHZhbHVlID0gIlgtT3BlcmF0b3IiLCBkZWZhdWx0VmFsdWUgPSAiYWRtaW4iKSBvcGVyYXRvcjogU3RyaW5nCiAgICApIHsKICAgICAgICBvc1JlbGVhc2VSZXBvc2l0b3J5LmRlbGV0ZUJ5SWQoaWQpCiAgICAgICAgYWZ0ZXJXcml0ZShvcGVyYXRvciwgImRlbGV0ZS1vcy1yZWxlYXNlIiwgIm9zX3JlbGVhc2UvJGlkIikKICAgIH0KCiAgICBAR2V0TWFwcGluZygiL3NvZnR3YXJlLXZlcnNpb25zIikKICAgIGZ1biBzb2Z0d2FyZVZlcnNpb25zKEBSZXF1ZXN0UGFyYW0ocmVxdWlyZWQgPSBmYWxzZSkgb3NSZWxlYXNlSWQ6IFVVSUQ/KTogTGlzdDxTb2Z0d2FyZVZlcnNpb25EdG8+ID0KICAgICAgICBzb2Z0d2FyZVZlcnNpb25SZXBvc2l0b3J5LmZpbmRBbGwoKQogICAgICAgICAgICAuZmlsdGVyIHsgb3NSZWxlYXNlSWQgPT0gbnVsbCB8fCBpdC5vc1JlbGVhc2UuaWQgPT0gb3NSZWxlYXNlSWQgfQogICAgICAgICAgICAubWFwIHsgaXQudG9EdG8oKSB9CgogICAgQFBvc3RNYXBwaW5nKCIvc29mdHdhcmUtdmVyc2lvbnMiKQogICAgQFRyYW5zYWN0aW9uYWwKICAgIGZ1biBjcmVhdGVTb2Z0d2FyZVZlcnNpb24oCiAgICAgICAgQFJlcXVlc3RIZWFkZXIodmFsdWUgPSAiWC1PcGVyYXRvciIsIGRlZmF1bHRWYWx1ZSA9ICJhZG1pbiIpIG9wZXJhdG9yOiBTdHJpbmcsCiAgICAgICAgQFJlcXVlc3RCb2R5IGJvZHk6IFNvZnR3YXJlVmVyc2lvbkR0bwogICAgKTogU29mdHdhcmVWZXJzaW9uRHRvIHsKICAgICAgICB2YWwgc29mdHdhcmUgPSBzb2Z0d2FyZVJlcG9zaXRvcnkuZmluZEJ5S2V5KGJvZHkuc29mdHdhcmVLZXkpCiAgICAgICAgICAgID86IHNvZnR3YXJlUmVwb3NpdG9yeS5zYXZlKFNvZnR3YXJlKGlkID0gVVVJRC5yYW5kb21VVUlEKCksIGtleSA9IGJvZHkuc29mdHdhcmVLZXksIGRpc3BsYXlOYW1lID0gYm9keS5zb2Z0d2FyZUtleSkpCiAgICAgICAgdmFsIG9zUmVsZWFzZSA9IG9zUmVsZWFzZVJlcG9zaXRvcnkuZmluZEJ5SWQoVVVJRC5mcm9tU3RyaW5nKGJvZHkub3NSZWxlYXNlSWQpKQogICAgICAgICAgICAub3JFbHNlVGhyb3cgeyBBcGlFeGNlcHRpb24oSHR0cFN0YXR1cy5OT1RfRk9VTkQsIEVycm9yQ29kZXMuTk9UX0ZPVU5ELCAib3MgcmVsZWFzZSBub3QgZm91bmQiKSB9CiAgICAgICAgdmFsIGVudGl0eSA9IHNvZnR3YXJlVmVyc2lvblJlcG9zaXRvcnkuc2F2ZSgKICAgICAgICAgICAgU29mdHdhcmVWZXJzaW9uKAogICAgICAgICAgICAgICAgaWQgPSBVVUlELnJhbmRvbVVVSUQoKSwKICAgICAgICAgICAgICAgIHNvZnR3YXJlID0gc29mdHdhcmUsCiAgICAgICAgICAgICAgICBvc1JlbGVhc2UgPSBvc1JlbGVhc2UsCiAgICAgICAgICAgICAgICB2ZXJzaW9uID0gYm9keS52ZXJzaW9uLAogICAgICAgICAgICAgICAgbWV0aG9kID0gYm9keS5tZXRob2QsCiAgICAgICAgICAgICAgICBzb3VyY2UgPSBib2R5LnNvdXJjZSwKICAgICAgICAgICAgICAgIHBhY2thZ2VOYW1lID0gYm9keS5wYWNrYWdlTmFtZSwKICAgICAgICAgICAgICAgIHZlbmRvciA9IGJvZHkudmVuZG9yLAogICAgICAgICAgICAgICAgbm90ZXMgPSBib2R5Lm5vdGVzLAogICAgICAgICAgICAgICAgcHVibGlzaGVkID0gYm9keS5wdWJsaXNoZWQsCiAgICAgICAgICAgICAgICBjcmVhdGVkQXQgPSBJbnN0YW50Lm5vdygpLAogICAgICAgICAgICAgICAgdXBkYXRlZEF0ID0gSW5zdGFudC5ub3coKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFmdGVyV3JpdGUob3BlcmF0b3IsICJjcmVhdGUtc29mdHdhcmUtdmVyc2lvbiIsICJzb2Z0d2FyZV92ZXJzaW9uLyR7ZW50aXR5LmlkfSIsIGJvZHkpCiAgICAgICAgcmV0dXJuIGVudGl0eS50b0R0bygpCiAgICB9CgogICAgQFB1dE1hcHBpbmcoIi9zb2Z0d2FyZS12ZXJzaW9ucy97aWR9IikKICAgIEBUcmFuc2FjdGlvbmFsCiAgICBmdW4gdXBkYXRlU29mdHdhcmVWZXJzaW9uKAogICAgICAgIEBQYXRoVmFyaWFibGUgaWQ6IFVVSUQsCiAgICAgICAgQFJlcXVlc3RIZWFkZXIodmFsdWUgPSAiWC1PcGVyYXRvciIsIGRlZmF1bHRWYWx1ZSA9ICJhZG1pbiIpIG9wZXJhdG9yOiBTdHJpbmcsCiAgICAgICAgQFJlcXVlc3RCb2R5IGJvZHk6IFNvZnR3YXJlVmVyc2lvbkR0bwogICAgKTogU29mdHdhcmVWZXJzaW9uRHRvIHsKICAgICAgICB2YWwgZW50aXR5ID0gc29mdHdhcmVWZXJzaW9uUmVwb3NpdG9yeS5maW5kQnlJZChpZCkKICAgICAgICAgICAgLm9yRWxzZVRocm93IHsgQXBpRXhjZXB0aW9uKEh0dHBTdGF0dXMuTk9UX0ZPVU5ELCBFcnJvckNvZGVzLk5PVF9GT1VORCwgInNvZnR3YXJlIHZlcnNpb24gbm90IGZvdW5kIikgfQogICAgICAgIHZhbCBiZWZvcmUgPSBlbnRpdHkudG9EdG8oKQogICAgICAgIGVudGl0eS52ZXJzaW9uID0gYm9keS52ZXJzaW9uCiAgICAgICAgZW50aXR5Lm1ldGhvZCA9IGJvZHkubWV0aG9kCiAgICAgICAgZW50aXR5LnNvdXJjZSA9IGJvZHkuc291cmNlCiAgICAgICAgZW50aXR5LnBhY2thZ2VOYW1lID0gYm9keS5wYWNrYWdlTmFtZQogICAgICAgIGVudGl0eS52ZW5kb3IgPSBib2R5LnZlbmRvcgogICAgICAgIGVudGl0eS5ub3RlcyA9IGJvZHkubm90ZXMKICAgICAgICBlbnRpdHkucHVibGlzaGVkID0gYm9keS5wdWJsaXNoZWQKICAgICAgICBlbnRpdHkudXBkYXRlZEF0ID0gSW5zdGFudC5ub3coKQogICAgICAgIGFmdGVyV3JpdGUob3BlcmF0b3IsICJ1cGRhdGUtc29mdHdhcmUtdmVyc2lvbiIsICJzb2Z0d2FyZV92ZXJzaW9uLyRpZCIsIGJlZm9yZSwgYm9keSkKICAgICAgICByZXR1cm4gZW50aXR5LnRvRHRvKCkKICAgIH0KCiAgICBARGVsZXRlTWFwcGluZygiL3NvZnR3YXJlLXZlcnNpb25zL3tpZH0iKQogICAgQFRyYW5zYWN0aW9uYWwKICAgIGZ1biBkZWxldGVTb2Z0d2FyZVZlcnNpb24oCiAgICAgICAgQFBhdGhWYXJpYWJsZSBpZDogVVVJRCwKICAgICAgICBAUmVxdWVzdEhlYWRlcih2YWx1ZSA9ICJYLU9wZXJhdG9yIiwgZGVmYXVsdFZhbHVlID0gImFkbWluIikgb3BlcmF0b3I6IFN0cmluZwogICAgKSB7CiAgICAgICAgc29mdHdhcmVWZXJzaW9uUmVwb3NpdG9yeS5kZWxldGVCeUlkKGlkKQogICAgICAgIGFmdGVyV3JpdGUob3BlcmF0b3IsICJkZWxldGUtc29mdHdhcmUtdmVyc2lvbiIsICJzb2Z0d2FyZV92ZXJzaW9uLyRpZCIpCiAgICB9CgogICAgQEdldE1hcHBpbmcoIi9wYWNrcyIpCiAgICBmdW4gcGFja3MoKSA9IHBhY2tSZXBvc2l0b3J5LmZpbmRBbGwoKS5tYXAgewogICAgICAgIG1hcE9mKAogICAgICAgICAgICAiaWQiIHRvIGl0LmlkLnRvU3RyaW5nKCksCiAgICAgICAgICAgICJjb2RlIiB0byBpdC5jb2RlLAogICAgICAgICAgICAibmFtZSIgdG8gaXQubmFtZSwKICAgICAgICAgICAgImRlc2NyaXB0aW9uIiB0byBpdC5kZXNjcmlwdGlvbiwKICAgICAgICAgICAgImVuYWJsZWQiIHRvIGl0LmVuYWJsZWQKICAgICAgICApCiAgICB9CgogICAgQFBvc3RNYXBwaW5nKCIvcGFja3MiKQogICAgQFRyYW5zYWN0aW9uYWwKICAgIGZ1biBjcmVhdGVQYWNrKAogICAgICAgIEBSZXF1ZXN0SGVhZGVyKHZhbHVlID0gIlgtT3BlcmF0b3IiLCBkZWZhdWx0VmFsdWUgPSAiYWRtaW4iKSBvcGVyYXRvcjogU3RyaW5nLAogICAgICAgIEBSZXF1ZXN0Qm9keSBib2R5OiBNYXA8U3RyaW5nLCBBbnk+CiAgICApOiBNYXA8U3RyaW5nLCBBbnk/PiB7CiAgICAgICAgdmFsIGVudGl0eSA9IHBhY2tSZXBvc2l0b3J5LnNhdmUoCiAgICAgICAgICAgIFBhY2soCiAgICAgICAgICAgICAgICBpZCA9IFVVSUQucmFuZG9tVVVJRCgpLAogICAgICAgICAgICAgICAgY29kZSA9IGJvZHlbImNvZGUiXT8udG9TdHJpbmcoKS5vckVtcHR5KCksCiAgICAgICAgICAgICAgICBuYW1lID0gYm9keVsibmFtZSJdPy50b1N0cmluZygpLm9yRW1wdHkoKSwKICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uID0gYm9keVsiZGVzY3JpcHRpb24iXT8udG9TdHJpbmcoKSwKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBib2R5WyJlbmFibGVkIl0gYXM/IEJvb2xlYW4gPzogdHJ1ZQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFmdGVyV3JpdGUob3BlcmF0b3IsICJjcmVhdGUtcGFjayIsICJwYWNrLyR7ZW50aXR5LmlkfSIsIGJvZHkpCiAgICAgICAgcmV0dXJuIG1hcE9mKCJpZCIgdG8gZW50aXR5LmlkLnRvU3RyaW5nKCksICJjb2RlIiB0byBlbnRpdHkuY29kZSwgIm5hbWUiIHRvIGVudGl0eS5uYW1lKQogICAgfQoKICAgIEBQdXRNYXBwaW5nKCIvcGFja3Mve2lkfS9lbmFibGVkIikKICAgIEBUcmFuc2FjdGlvbmFsCiAgICBmdW4gdG9nZ2xlUGFjaygKICAgICAgICBAUGF0aFZhcmlhYmxlIGlkOiBVVUlELAogICAgICAgIEBSZXF1ZXN0UGFyYW0gZW5hYmxlZDogQm9vbGVhbiwKICAgICAgICBAUmVxdWVzdEhlYWRlcih2YWx1ZSA9ICJYLU9wZXJhdG9yIiwgZGVmYXVsdFZhbHVlID0gImFkbWluIikgb3BlcmF0b3I6IFN0cmluZwogICAgKTogTWFwPFN0cmluZywgQW55Pz4gewogICAgICAgIHZhbCBlbnRpdHkgPSBwYWNrUmVwb3NpdG9yeS5maW5kQnlJZChpZCkKICAgICAgICAgICAgLm9yRWxzZVRocm93IHsgQXBpRXhjZXB0aW9uKEh0dHBTdGF0dXMuTk9UX0ZPVU5ELCBFcnJvckNvZGVzLk5PVF9GT1VORCwgInBhY2sgbm90IGZvdW5kIikgfQogICAgICAgIGVudGl0eS5lbmFibGVkID0gZW5hYmxlZAogICAgICAgIGFmdGVyV3JpdGUob3BlcmF0b3IsICJ0b2dnbGUtcGFjayIsICJwYWNrLyRpZCIsIGFmdGVyID0gbWFwT2YoImVuYWJsZWQiIHRvIGVuYWJsZWQpKQogICAgICAgIHJldHVybiBtYXBPZigiaWQiIHRvIGlkLnRvU3RyaW5nKCksICJlbmFibGVkIiB0byBlbmFibGVkKQogICAgfQoKICAgIEBHZXRNYXBwaW5nKCIvc2NyaXB0cyIpCiAgICBmdW4gc2NyaXB0cyhAUmVxdWVzdFBhcmFtIHBhY2tDb2RlOiBTdHJpbmcpOiBMaXN0PE1hcDxTdHJpbmcsIEFueT8+PiB7CiAgICAgICAgdmFsIHBhY2sgPSBwYWNrUmVwb3NpdG9yeS5maW5kQnlDb2RlKHBhY2tDb2RlKQogICAgICAgICAgICA/OiB0aHJvdyBBcGlFeGNlcHRpb24oSHR0cFN0YXR1cy5OT1RfRk9VTkQsIEVycm9yQ29kZXMuTk9UX0ZPVU5ELCAicGFjayBub3QgZm91bmQiKQogICAgICAgIHJldHVybiBzY3JpcHRSZXBvc2l0b3J5LmZpbmRBbGxCeVBhY2tJZChwYWNrLmlkISEpLm1hcCB7CiAgICAgICAgICAgIG1hcE9mKAogICAgICAgICAgICAgICAgImlkIiB0byBpdC5pZC50b1N0cmluZygpLAogICAgICAgICAgICAgICAgInJlcG8iIHRvIGl0LnJlcG8sCiAgICAgICAgICAgICAgICAicmVmIiB0byBpdC5yZWYsCiAgICAgICAgICAgICAgICAicGF0aCIgdG8gaXQucGF0aCwKICAgICAgICAgICAgICAgICJzaGEyNTYiIHRvIGl0LnNoYTI1NiwKICAgICAgICAgICAgICAgICJwdWJsaXNoZWRBdCIgdG8gaXQucHVibGlzaGVkQXQKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBAUG9zdE1hcHBpbmcoIi9zY3JpcHRzIikKICAgIEBUcmFuc2FjdGlvbmFsCiAgICBmdW4gY3JlYXRlU2NyaXB0KAogICAgICAgIEBSZXF1ZXN0SGVhZGVyKHZhbHVlID0gIlgtT3BlcmF0b3IiLCBkZWZhdWx0VmFsdWUgPSAiYWRtaW4iKSBvcGVyYXRvcjogU3RyaW5nLAogICAgICAgIEBSZXF1ZXN0Qm9keSBib2R5OiBNYXA8U3RyaW5nLCBBbnk+CiAgICApOiBNYXA8U3RyaW5nLCBBbnk/PiB7CiAgICAgICAgdmFsIHBhY2sgPSBwYWNrUmVwb3NpdG9yeS5maW5kQnlDb2RlKGJvZHlbInBhY2tDb2RlIl0/LnRvU3RyaW5nKCkub3JFbXB0eSgpKQogICAgICAgICAgICA/OiB0aHJvdyBBcGlFeGNlcHRpb24oSHR0cFN0YXR1cy5OT1RfRk9VTkQsIEVycm9yQ29kZXMuTk9UX0ZPVU5ELCAicGFjayBub3QgZm91bmQiKQogICAgICAgIHZhbCByZWYgPSBib2R5WyJyZWYiXT8udG9TdHJpbmcoKS5vckVtcHR5KCkKICAgICAgICBpZiAoIVJlZ2V4KCJeWzAtOWEtZl17NDB9JCIpLm1hdGNoZXMocmVmKSAmJiAhUmVnZXgoIl52P1xcZCtcXC5cXGQrXFwuXFxkKy4qJCIpLm1hdGNoZXMocmVmKSkgewogICAgICAgICAgICB0aHJvdyBBcGlFeGNlcHRpb24oSHR0cFN0YXR1cy5CQURfUkVRVUVTVCwgRXJyb3JDb2Rlcy5WQUxJREFUSU9OLCAic2NyaXB0IHJlZiBtdXN0IGJlIGEgdGFnIG9yIGNvbW1pdCBzaGEiKQogICAgICAgIH0KICAgICAgICB2YWwgZW50aXR5ID0gc2NyaXB0UmVwb3NpdG9yeS5zYXZlKAogICAgICAgICAgICBTY3JpcHQoCiAgICAgICAgICAgICAgICBpZCA9IFVVSUQucmFuZG9tVVVJRCgpLAogICAgICAgICAgICAgICAgcGFjayA9IHBhY2ssCiAgICAgICAgICAgICAgICByZXBvID0gYm9keVsicmVwbyJdPy50b1N0cmluZygpLm9yRW1wdHkoKSwKICAgICAgICAgICAgICAgIHJlZiA9IHJlZiwKICAgICAgICAgICAgICAgIHBhdGggPSBib2R5WyJwYXRoIl0/LnRvU3RyaW5nKCkub3JFbXB0eSgpLAogICAgICAgICAgICAgICAgc2hhMjU2ID0gYm9keVsic2hhMjU2Il0/LnRvU3RyaW5nKCkub3JFbXB0eSgpLAogICAgICAgICAgICAgICAgcHVibGlzaGVkQXQgPSBpZiAoYm9keVsicHVibGlzaGVkIl0gYXM/IEJvb2xlYW4gPT0gdHJ1ZSkgSW5zdGFudC5ub3coKSBlbHNlIG51bGwKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBhZnRlcldyaXRlKG9wZXJhdG9yLCAiY3JlYXRlLXNjcmlwdCIsICJzY3JpcHQvJHtlbnRpdHkuaWR9IiwgYm9keSkKICAgICAgICByZXR1cm4gbWFwT2YoImlkIiB0byBlbnRpdHkuaWQudG9TdHJpbmcoKSwgInJlZiIgdG8gZW50aXR5LnJlZiwgInNoYTI1NiIgdG8gZW50aXR5LnNoYTI1NikKICAgIH0KCiAgICBAUG9zdE1hcHBpbmcoIi9yZXNvbHZlL3Rlc3QiKQogICAgZnVuIHJlc29sdmVUZXN0KEBSZXF1ZXN0Qm9keSBib2R5OiBSZXNvbHZlVGVzdFJlcXVlc3QpID0KICAgICAgICByZXNvbHZlU2VydmljZS5yZXNvbHZlKAogICAgICAgICAgICBSZXNvbHZlUmVxdWVzdER0byhib2R5Lm9zRmFtaWx5LCBib2R5Lm9zVmVyc2lvbiwgYm9keS5hcmNoLCBib2R5LnBhY2tDb2RlLCBib2R5Lm92ZXJyaWRlcykKICAgICAgICApCgogICAgQEdldE1hcHBpbmcoIi9hdWRpdC1sb2dzIikKICAgIGZ1biBhdWRpdExvZ3MoQFJlcXVlc3RQYXJhbShkZWZhdWx0VmFsdWUgPSAiMCIpIHBhZ2U6IEludCwgQFJlcXVlc3RQYXJhbShkZWZhdWx0VmFsdWUgPSAiNTAiKSBzaXplOiBJbnQpID0KICAgICAgICBhdWRpdExvZ1JlcG9zaXRvcnkuZmluZEFsbEJ5T3JkZXJCeVRzRGVzYyhQYWdlUmVxdWVzdC5vZihwYWdlLCBzaXplKSkubWFwIHsgQXVkaXRMb2dEdG8uZnJvbShpdCkgfQoKICAgIHByaXZhdGUgZnVuIGFmdGVyV3JpdGUoCiAgICAgICAgb3BlcmF0b3I6IFN0cmluZywKICAgICAgICBhY3Rpb246IFN0cmluZywKICAgICAgICB0YXJnZXQ6IFN0cmluZywKICAgICAgICBiZWZvcmU6IEFueT8gPSBudWxsLAogICAgICAgIGFmdGVyOiBBbnk/ID0gbnVsbAogICAgKSB7CiAgICAgICAgYXVkaXRTZXJ2aWNlLnJlY29yZChvcGVyYXRvciwgYWN0aW9uLCB0YXJnZXQsIGJlZm9yZSwgYWZ0ZXIpCiAgICAgICAgcmVzb2x2ZVNlcnZpY2UuaW52YWxpZGF0ZSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gU29mdHdhcmVWZXJzaW9uLnRvRHRvKCkgPSBTb2Z0d2FyZVZlcnNpb25EdG8oCiAgICAgICAgaWQgPSBpZC50b1N0cmluZygpLAogICAgICAgIHNvZnR3YXJlS2V5ID0gc29mdHdhcmUua2V5LAogICAgICAgIG9zUmVsZWFzZUlkID0gb3NSZWxlYXNlLmlkISEudG9TdHJpbmcoKSwKICAgICAgICB2ZXJzaW9uID0gdmVyc2lvbiwKICAgICAgICBtZXRob2QgPSBtZXRob2QsCiAgICAgICAgc291cmNlID0gc291cmNlLAogICAgICAgIHBhY2thZ2VOYW1lID0gcGFja2FnZU5hbWUsCiAgICAgICAgdmVuZG9yID0gdmVuZG9yLAogICAgICAgIG5vdGVzID0gbm90ZXMsCiAgICAgICAgcHVibGlzaGVkID0gcHVibGlzaGVkCiAgICApCn0K
+package dev.knoshop.server.api
+
+import dev.knoshop.server.api.dto.AdminLoginRequest
+import dev.knoshop.server.api.dto.AuditLogDto
+import dev.knoshop.server.api.dto.OsReleaseDto
+import dev.knoshop.server.api.dto.RefreshRequest
+import dev.knoshop.server.api.dto.ResolveRequestDto
+import dev.knoshop.server.api.dto.ResolveTestRequest
+import dev.knoshop.server.api.dto.SoftwareVersionDto
+import dev.knoshop.server.api.dto.TokenResponse
+import dev.knoshop.server.domain.ResolveService
+import dev.knoshop.server.domain.entity.OsRelease
+import dev.knoshop.server.domain.entity.Pack
+import dev.knoshop.server.domain.entity.Script
+import dev.knoshop.server.domain.entity.Software
+import dev.knoshop.server.domain.entity.SoftwareVersion
+import dev.knoshop.server.domain.repository.AuditLogRepository
+import dev.knoshop.server.domain.repository.OsReleaseRepository
+import dev.knoshop.server.domain.repository.PackRepository
+import dev.knoshop.server.domain.repository.ScriptRepository
+import dev.knoshop.server.domain.repository.SoftwareRepository
+import dev.knoshop.server.domain.repository.SoftwareVersionRepository
+import dev.knoshop.server.infra.AuditService
+import dev.knoshop.server.infra.security.JwtService
+import dev.knoshop.server.support.ApiException
+import dev.knoshop.server.support.ErrorCodes
+import org.springframework.beans.factory.annotation.Value
+import org.springframework.data.domain.PageRequest
+import org.springframework.http.HttpStatus
+import org.springframework.security.crypto.password.PasswordEncoder
+import org.springframework.transaction.annotation.Transactional
+import org.springframework.web.bind.annotation.DeleteMapping
+import org.springframework.web.bind.annotation.GetMapping
+import org.springframework.web.bind.annotation.PathVariable
+import org.springframework.web.bind.annotation.PostMapping
+import org.springframework.web.bind.annotation.PutMapping
+import org.springframework.web.bind.annotation.RequestBody
+import org.springframework.web.bind.annotation.RequestHeader
+import org.springframework.web.bind.annotation.RequestMapping
+import org.springframework.web.bind.annotation.RequestParam
+import org.springframework.web.bind.annotation.RestController
+import java.time.Instant
+import java.time.LocalDate
+import java.util.UUID
+
+@RestController
+@RequestMapping("/api/v1/admin")
+class AdminController(
+    private val osReleaseRepository: OsReleaseRepository,
+    private val softwareRepository: SoftwareRepository,
+    private val softwareVersionRepository: SoftwareVersionRepository,
+    private val packRepository: PackRepository,
+    private val scriptRepository: ScriptRepository,
+    private val auditLogRepository: AuditLogRepository,
+    private val resolveService: ResolveService,
+    private val auditService: AuditService,
+    private val jwtService: JwtService,
+    private val passwordEncoder: PasswordEncoder,
+    @Value("\${knoshop.admin.bootstrap-username:admin}") private val bootstrapUser: String,
+    @Value("\${knoshop.admin.bootstrap-password}") private val bootstrapPassword: String
+) {
+    /** 明文仅用于首次启动注入；进入内存后立即用 BCrypt(cost=12) 散列，不落库、不回显。 */
+    private val bootstrapHash: String =
+        if (bootstrapPassword.startsWith("\$2")) bootstrapPassword else passwordEncoder.encode(bootstrapPassword)
+
+    @PostMapping("/auth/login")
+    fun login(@RequestBody body: AdminLoginRequest): TokenResponse {
+        val userMatches = body.username == bootstrapUser
+        val passwordMatches = passwordEncoder.matches(body.password, bootstrapHash)
+        if (!userMatches || !passwordMatches) {
+            throw ApiException(HttpStatus.UNAUTHORIZED, ErrorCodes.UNAUTHORIZED, "invalid credentials")
+        }
+        val pair = jwtService.issue(body.username)
+        auditService.record(body.username, "login", "admin", after = mapOf("username" to body.username))
+        return TokenResponse(pair.accessToken, pair.refreshToken, pair.expiresIn)
+    }
+
+    @PostMapping("/auth/refresh")
+    fun refresh(@RequestBody body: RefreshRequest): TokenResponse {
+        val username = jwtService.validateRefresh(body.refreshToken)
+            ?: throw ApiException(HttpStatus.UNAUTHORIZED, ErrorCodes.UNAUTHORIZED, "invalid refresh token")
+        val pair = jwtService.issue(username)
+        return TokenResponse(pair.accessToken, pair.refreshToken, pair.expiresIn)
+    }
+
+    @GetMapping("/os-releases")
+    fun osReleases(): List<OsReleaseDto> =
+        osReleaseRepository.findAll().map { OsReleaseDto.from(it) }
+
+    @PostMapping("/os-releases")
+    @Transactional
+    fun createOsRelease(
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String,
+        @RequestBody body: OsReleaseDto
+    ): OsReleaseDto {
+        val entity = osReleaseRepository.save(
+            OsRelease(
+                id = UUID.randomUUID(),
+                family = body.family,
+                version = body.version,
+                arch = body.arch,
+                codename = body.codename,
+                eolDate = body.eolDate,
+                enabled = body.enabled,
+                createdAt = Instant.now(),
+                updatedAt = Instant.now()
+            )
+        )
+        afterWrite(operator, "create-os-release", "os_release/${entity.id}", body)
+        return OsReleaseDto.from(entity)
+    }
+
+    @PutMapping("/os-releases/{id}")
+    @Transactional
+    fun updateOsRelease(
+        @PathVariable id: UUID,
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String,
+        @RequestBody body: OsReleaseDto
+    ): OsReleaseDto {
+        val entity = osReleaseRepository.findById(id)
+            .orElseThrow { ApiException(HttpStatus.NOT_FOUND, ErrorCodes.NOT_FOUND, "os release not found") }
+        val before = OsReleaseDto.from(entity)
+        entity.family = body.family
+        entity.version = body.version
+        entity.arch = body.arch
+        entity.codename = body.codename
+        entity.eolDate = body.eolDate
+        entity.enabled = body.enabled
+        entity.updatedAt = Instant.now()
+        afterWrite(operator, "update-os-release", "os_release/$id", before, body)
+        return OsReleaseDto.from(entity)
+    }
+
+    @DeleteMapping("/os-releases/{id}")
+    @Transactional
+    fun deleteOsRelease(
+        @PathVariable id: UUID,
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String
+    ) {
+        osReleaseRepository.deleteById(id)
+        afterWrite(operator, "delete-os-release", "os_release/$id")
+    }
+
+    @GetMapping("/software-versions")
+    fun softwareVersions(@RequestParam(required = false) osReleaseId: UUID?): List<SoftwareVersionDto> =
+        softwareVersionRepository.findAll()
+            .filter { osReleaseId == null || it.osRelease.id == osReleaseId }
+            .map { it.toDto() }
+
+    @PostMapping("/software-versions")
+    @Transactional
+    fun createSoftwareVersion(
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String,
+        @RequestBody body: SoftwareVersionDto
+    ): SoftwareVersionDto {
+        val software = softwareRepository.findByKey(body.softwareKey)
+            ?: softwareRepository.save(Software(id = UUID.randomUUID(), key = body.softwareKey, displayName = body.softwareKey))
+        val osRelease = osReleaseRepository.findById(UUID.fromString(body.osReleaseId))
+            .orElseThrow { ApiException(HttpStatus.NOT_FOUND, ErrorCodes.NOT_FOUND, "os release not found") }
+        val entity = softwareVersionRepository.save(
+            SoftwareVersion(
+                id = UUID.randomUUID(),
+                software = software,
+                osRelease = osRelease,
+                version = body.version,
+                method = body.method,
+                source = body.source,
+                packageName = body.packageName,
+                vendor = body.vendor,
+                notes = body.notes,
+                published = body.published,
+                createdAt = Instant.now(),
+                updatedAt = Instant.now()
+            )
+        )
+        afterWrite(operator, "create-software-version", "software_version/${entity.id}", body)
+        return entity.toDto()
+    }
+
+    @PutMapping("/software-versions/{id}")
+    @Transactional
+    fun updateSoftwareVersion(
+        @PathVariable id: UUID,
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String,
+        @RequestBody body: SoftwareVersionDto
+    ): SoftwareVersionDto {
+        val entity = softwareVersionRepository.findById(id)
+            .orElseThrow { ApiException(HttpStatus.NOT_FOUND, ErrorCodes.NOT_FOUND, "software version not found") }
+        val before = entity.toDto()
+        entity.version = body.version
+        entity.method = body.method
+        entity.source = body.source
+        entity.packageName = body.packageName
+        entity.vendor = body.vendor
+        entity.notes = body.notes
+        entity.published = body.published
+        entity.updatedAt = Instant.now()
+        afterWrite(operator, "update-software-version", "software_version/$id", before, body)
+        return entity.toDto()
+    }
+
+    @DeleteMapping("/software-versions/{id}")
+    @Transactional
+    fun deleteSoftwareVersion(
+        @PathVariable id: UUID,
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String
+    ) {
+        softwareVersionRepository.deleteById(id)
+        afterWrite(operator, "delete-software-version", "software_version/$id")
+    }
+
+    @GetMapping("/packs")
+    fun packs() = packRepository.findAll().map {
+        mapOf(
+            "id" to it.id.toString(),
+            "code" to it.code,
+            "name" to it.name,
+            "description" to it.description,
+            "enabled" to it.enabled
+        )
+    }
+
+    @PostMapping("/packs")
+    @Transactional
+    fun createPack(
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String,
+        @RequestBody body: Map<String, Any>
+    ): Map<String, Any?> {
+        val entity = packRepository.save(
+            Pack(
+                id = UUID.randomUUID(),
+                code = body["code"]?.toString().orEmpty(),
+                name = body["name"]?.toString().orEmpty(),
+                description = body["description"]?.toString(),
+                enabled = body["enabled"] as? Boolean ?: true
+            )
+        )
+        afterWrite(operator, "create-pack", "pack/${entity.id}", body)
+        return mapOf("id" to entity.id.toString(), "code" to entity.code, "name" to entity.name)
+    }
+
+    @PutMapping("/packs/{id}/enabled")
+    @Transactional
+    fun togglePack(
+        @PathVariable id: UUID,
+        @RequestParam enabled: Boolean,
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String
+    ): Map<String, Any?> {
+        val entity = packRepository.findById(id)
+            .orElseThrow { ApiException(HttpStatus.NOT_FOUND, ErrorCodes.NOT_FOUND, "pack not found") }
+        entity.enabled = enabled
+        afterWrite(operator, "toggle-pack", "pack/$id", after = mapOf("enabled" to enabled))
+        return mapOf("id" to id.toString(), "enabled" to enabled)
+    }
+
+    @GetMapping("/scripts")
+    fun scripts(@RequestParam packCode: String): List<Map<String, Any?>> {
+        val pack = packRepository.findByCode(packCode)
+            ?: throw ApiException(HttpStatus.NOT_FOUND, ErrorCodes.NOT_FOUND, "pack not found")
+        return scriptRepository.findAllByPackId(pack.id!!).map {
+            mapOf(
+                "id" to it.id.toString(),
+                "repo" to it.repo,
+                "ref" to it.ref,
+                "path" to it.path,
+                "sha256" to it.sha256,
+                "publishedAt" to it.publishedAt
+            )
+        }
+    }
+
+    @PostMapping("/scripts")
+    @Transactional
+    fun createScript(
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String,
+        @RequestBody body: Map<String, Any>
+    ): Map<String, Any?> {
+        val pack = packRepository.findByCode(body["packCode"]?.toString().orEmpty())
+            ?: throw ApiException(HttpStatus.NOT_FOUND, ErrorCodes.NOT_FOUND, "pack not found")
+        val ref = body["ref"]?.toString().orEmpty()
+        if (!Regex("^[0-9a-f]{40}$").matches(ref) && !Regex("^v?\\d+\\.\\d+\\.\\d+.*$").matches(ref)) {
+            throw ApiException(HttpStatus.BAD_REQUEST, ErrorCodes.VALIDATION, "script ref must be a tag or commit sha")
+        }
+        val entity = scriptRepository.save(
+            Script(
+                id = UUID.randomUUID(),
+                pack = pack,
+                repo = body["repo"]?.toString().orEmpty(),
+                ref = ref,
+                path = body["path"]?.toString().orEmpty(),
+                sha256 = body["sha256"]?.toString().orEmpty(),
+                publishedAt = if (body["published"] as? Boolean == true) Instant.now() else null
+            )
+        )
+        afterWrite(operator, "create-script", "script/${entity.id}", body)
+        return mapOf("id" to entity.id.toString(), "ref" to entity.ref, "sha256" to entity.sha256)
+    }
+
+    @PostMapping("/resolve/test")
+    fun resolveTest(@RequestBody body: ResolveTestRequest) =
+        resolveService.resolve(
+            ResolveRequestDto(body.osFamily, body.osVersion, body.arch, body.packCode, body.overrides)
+        )
+
+    @GetMapping("/audit-logs")
+    fun auditLogs(@RequestParam(defaultValue = "0") page: Int, @RequestParam(defaultValue = "50") size: Int) =
+        auditLogRepository.findAllByOrderByTsDesc(PageRequest.of(page, size)).map { AuditLogDto.from(it) }
+
+    private fun afterWrite(
+        operator: String,
+        action: String,
+        target: String,
+        before: Any? = null,
+        after: Any? = null
+    ) {
+        auditService.record(operator, action, target, before, after)
+        resolveService.invalidate()
+    }
+
+    private fun SoftwareVersion.toDto() = SoftwareVersionDto(
+        id = id.toString(),
+        softwareKey = software.key,
+        osReleaseId = osRelease.id!!.toString(),
+        version = version,
+        method = method,
+        source = source,
+        packageName = packageName,
+        vendor = vendor,
+        notes = notes,
+        published = published
+    )
+}

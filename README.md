@@ -1,1 +1,41 @@
-IyBrbm9zaG9wLXNlcnZlcgoKa25vc2hvcCDnmoTniYjmnKznn6Xor4bkuK3lj7DvvIjlm5vkuKrku5PlupPkuYvkuIDvvInvvJpKYXZhIDI2ICsgS290bGluICsgU3ByaW5nIEJvb3QgNC4yICsgUG9zdGdyZVNRTCAxNyArIEZseXdheeOAggoKKirlj6rlgZrniYjmnKzlhrPnrZYqKu+8mue7tOaKpCBPUyDnn6npmLXjgIHova/ku7bniYjmnKzjgIHmnI3liqHljIXnvJbmjpLjgIHohJrmnKzmoKHpqozlkozvvJvmiafooYzkvZPosIPnlKggYEdFVCAvYXBpL3YxL3Jlc29sdmVgIOiOt+W+lyLor6Xns7vnu5/or6Xoo4Xku4DkuYjniYjmnKwi44CC566h55CG56uv77yIa25vc2hvcC1zZXJ2ZXItd2Vi77yJ6LSf6LSj57u05oqk6L+Z5Lqb5pWw5o2u44CCCgojIyDlv6vpgJ/lvIDlp4sKCmBgYGJhc2gKIyAxLiBQb3N0Z3JlU1FMIDE377yI56S65L6L77yJCmNyZWF0ZWRiIGtub3Nob3AKCiMgMi4g6YWN572uCmV4cG9ydCBLU0hPUF9EQl9QQVNTV09SRD0uLi4gICAgICAjIGpkYmM6cG9zdGdyZXNxbDovL2xvY2FsaG9zdDo1NDMyL2tub3Nob3AKZXhwb3J0IEtTSE9QX0FQSV9LRVk9Li4uICAgICAgICAgICMga25vc2hvcCDmnLrlmajosIPnlKjlh63or4EKZXhwb3J0IEtTSE9QX0FETUlOX1BBU1NXT1JEPS4uLiAgICMg566h55CG56uv5byV5a+86LSm5Y+35a+G56CBCmV4cG9ydCBLU0hPUF9KV1RfU0VDUkVUPS4uLiAgICAgICAjIGJhc2U2NCDnmoQgMzIrIOWtl+iKguWvhumSpQoKIyAzLiDov5DooYzvvIhHcmFkbGUgOS4yK++8jHRvb2xjaGFpbiBKREsgMjbvvIkKLi9ncmFkbGV3IGJvb3RSdW4KYGBgCgojIyDlhbPplK7nq6/ngrkKCnwg5pa55rOVIHwg6Lev5b6EIHwg6K+05piOIHwKfC0tLXwtLS18LS0tfAp8IEdFVCB8IGAvYXBpL3YxL3Jlc29sdmU/b3NGYW1pbHk9Jm9zVmVyc2lvbj0mYXJjaD0mcGFja0NvZGU9YCB8IOeJiOacrOino+aekO+8iGV4YWN0IOKGkiBmYWxsYmFjay12ZXJzaW9uIOKGkiBmYWxsYmFjay1hcmNoIOKGkiBLU0gtNDQwNO+8iSB8CnwgR0VUIHwgYC9hcGkvdjEvcGFja3NgIC8gYC9hcGkvdjEvcGFja2FnZXNgIC8gYC9hcGkvdjEvc2NyaXB0cy97cGFja0NvZGV9YCB8IOacjeWKoeWMhSAvIOWPr+eUqOeJiOacrCAvIOiEmuacrOS4jiBzaGEyNTYgfAp8IFBPU1QgfCBgL2FwaS92MS9hZG1pbi9hdXRoL2xvZ2luYCB8IEpXVCDnmbvlvZXvvIhhY2Nlc3MgMzBtaW4gKyByZWZyZXNoIDdk77yJIHwKfCBDUlVEIHwgYC9hcGkvdjEvYWRtaW4vb3MtcmVsZWFzZXNgIOetiSB8IOeuoeeQhuerr+aVsOaNrue7tOaKpO+8iOWGmeaTjeS9nOWNs+WkseaViOino+aekOe8k+WtmO+8iSB8CnwgUE9TVCB8IGAvYXBpL3YxL2FkbWluL3Jlc29sdmUvdGVzdGAgfCDop6PmnpDmtYvor5Xlj7DvvIjkuI7nlJ/kuqflkIzkuIDlpZfmnI3liqHku6PnoIHvvIkgfAoK5py65Zmo5o6l5Y+j6LWwIGBYLUFwaS1LZXlg77yI5bi46YeP5pe26Ze05q+U6L6D77yJ77yb566h55CG5o6l5Y+j6LWwIEJlYXJlciBKV1TvvJtBY3R1YXRvciDku4XmmrTpnLIgaGVhbHRoL2luZm8vbWV0cmljc+OAggoKIyMg5pWw5o2uCgpGbHl3YXkg6L+B56e7IGBzcmMvbWFpbi9yZXNvdXJjZXMvZGIvbWlncmF0aW9uL1YxX19pbml0LnNxbGDvvJrlu7rooaggKyBVYnVudHUvRGViaWFuIOWfuue6v+S4jiBgc3RhbmRhcmRgIOacjeWKoeWMheekuuS+i+aVsOaNru+8iCoq56S65oSP5YC877yM5LiK57q/5YmN5b+F6aG75a6e5rWL5pu/5o2iKirvvInjgIJgc2NyaXB0YCDooajkuK3nmoQgc2hhMjU2IOWvueW6lCBrbm9zaG9wIOS7k+W6kyBgc2NyaXB0cy9wYWNrcy9zdGFuZGFyZC9pbnN0YWxsLnNoYCDlvZPliY3lhoXlrrnjgIIKCiMjIExpY2Vuc2UKCkFwYWNoZS0yLjAK
+# knoshop-server
+
+knoshop 的版本知识中台（四个仓库之一）：Java 26 + Kotlin + Spring Boot 4.2 + PostgreSQL 17 + Flyway。
+
+**只做版本决策**：维护 OS 矩阵、软件版本、服务包编排、脚本校验和；执行体调用 `GET /api/v1/resolve` 获得"该系统该装什么版本"。管理端（knoshop-server-web）负责维护这些数据。
+
+## 快速开始
+
+```bash
+# 1. PostgreSQL 17（示例）
+createdb knoshop
+
+# 2. 配置
+export KSHOP_DB_PASSWORD=...      # jdbc:postgresql://localhost:5432/knoshop
+export KSHOP_API_KEY=...          # knoshop 机器调用凭证
+export KSHOP_ADMIN_PASSWORD=...   # 管理端引导账号密码
+export KSHOP_JWT_SECRET=...       # base64 的 32+ 字节密钥
+
+# 3. 运行（Gradle 9.2+，toolchain JDK 26）
+./gradlew bootRun
+```
+
+## 关键端点
+
+| 方法 | 路径 | 说明 |
+|---|---|---|
+| GET | `/api/v1/resolve?osFamily=&osVersion=&arch=&packCode=` | 版本解析（exact → fallback-version → fallback-arch → KSH-4404） |
+| GET | `/api/v1/packs` / `/api/v1/packages` / `/api/v1/scripts/{packCode}` | 服务包 / 可用版本 / 脚本与 sha256 |
+| POST | `/api/v1/admin/auth/login` | JWT 登录（access 30min + refresh 7d） |
+| CRUD | `/api/v1/admin/os-releases` 等 | 管理端数据维护（写操作即失效解析缓存） |
+| POST | `/api/v1/admin/resolve/test` | 解析测试台（与生产同一套服务代码） |
+
+机器接口走 `X-Api-Key`（常量时间比较）；管理接口走 Bearer JWT；Actuator 仅暴露 health/info/metrics。
+
+## 数据
+
+Flyway 迁移 `src/main/resources/db/migration/V1__init.sql`：建表 + Ubuntu/Debian 基线与 `standard` 服务包示例数据（**示意值，上线前必须实测替换**）。`script` 表中的 sha256 对应 knoshop 仓库 `scripts/packs/standard/install.sh` 当前内容。
+
+## License
+
+Apache-2.0

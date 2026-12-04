@@ -1,1 +1,9 @@
-QGVjaG8gb2ZmCnNldGxvY2FsCndoZXJlIGdyYWRsZSA+bnVsIDI+bnVsCmlmIGVycm9ybGV2ZWwgMSAoCiAgZWNobyBncmFkbGUgbm90IGZvdW5kIGluIFBBVEguIEluc3RhbGwgR3JhZGxlIDkuMisgb3IgdXNlIGFuIElERSB3aXRoIEdyYWRsZSBzdXBwb3J0LiAxPiYyCiAgZXhpdCAvYiAxCikKZ3JhZGxlICUqCmVuZGxvY2FsCg==
+@echo off
+setlocal
+where gradle >nul 2>nul
+if errorlevel 1 (
+  echo gradle not found in PATH. Install Gradle 9.2+ or use an IDE with Gradle support. 1>&2
+  exit /b 1
+)
+gradle %*
+endlocal

@@ -1,1 +1,201 @@
-cGFja2FnZSBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLmVudGl0eQoKaW1wb3J0IGpha2FydGEucGVyc2lzdGVuY2UuQ29sdW1uCmltcG9ydCBqYWthcnRhLnBlcnNpc3RlbmNlLkVudGl0eQppbXBvcnQgamFrYXJ0YS5wZXJzaXN0ZW5jZS5GZXRjaFR5cGUKaW1wb3J0IGpha2FydGEucGVyc2lzdGVuY2UuSWQKaW1wb3J0IGpha2FydGEucGVyc2lzdGVuY2UuSm9pbkNvbHVtbgppbXBvcnQgamFrYXJ0YS5wZXJzaXN0ZW5jZS5NYW55VG9PbmUKaW1wb3J0IGpha2FydGEucGVyc2lzdGVuY2UuVGFibGUKaW1wb3J0IGpha2FydGEucGVyc2lzdGVuY2UuVW5pcXVlQ29uc3RyYWludAppbXBvcnQgamF2YS50aW1lLkluc3RhbnQKaW1wb3J0IGphdmEudGltZS5Mb2NhbERhdGUKaW1wb3J0IGphdmEudXRpbC5VVUlECgpARW50aXR5CkBUYWJsZShuYW1lID0gIm9zX3JlbGVhc2UiLCB1bmlxdWVDb25zdHJhaW50cyA9IFtVbmlxdWVDb25zdHJhaW50KGNvbHVtbk5hbWVzID0gWyJmYW1pbHkiLCAidmVyc2lvbiIsICJhcmNoIl0pXSkKY2xhc3MgT3NSZWxlYXNlKAogICAgQElkCiAgICB2YXIgaWQ6IFVVSUQ/ID0gbnVsbCwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgZmFtaWx5OiBTdHJpbmcgPSAiIiwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgdmVyc2lvbjogU3RyaW5nID0gIiIsCgogICAgdmFyIGNvZGVuYW1lOiBTdHJpbmc/ID0gbnVsbCwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgYXJjaDogU3RyaW5nID0gIiIsCgogICAgdmFyIGVvbERhdGU6IExvY2FsRGF0ZT8gPSBudWxsLAoKICAgIEBDb2x1bW4obnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgY3JlYXRlZEF0OiBJbnN0YW50ID0gSW5zdGFudC5ub3coKSwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgdXBkYXRlZEF0OiBJbnN0YW50ID0gSW5zdGFudC5ub3coKQopCgpARW50aXR5CkBUYWJsZShuYW1lID0gInNvZnR3YXJlIiwgdW5pcXVlQ29uc3RyYWludHMgPSBbVW5pcXVlQ29uc3RyYWludChjb2x1bW5OYW1lcyA9IFsia2V5Il0pXSkKY2xhc3MgU29mdHdhcmUoCiAgICBASWQKICAgIHZhciBpZDogVVVJRD8gPSBudWxsLAoKICAgIEBDb2x1bW4obmFtZSA9ICJrZXkiLCBudWxsYWJsZSA9IGZhbHNlKQogICAgdmFyIGtleTogU3RyaW5nID0gIiIsCgogICAgQENvbHVtbihuYW1lID0gImRpc3BsYXlfbmFtZSIsIG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgZGlzcGxheU5hbWU6IFN0cmluZyA9ICIiLAoKICAgIHZhciBjYXRlZ29yeTogU3RyaW5nPyA9IG51bGwsCgogICAgQENvbHVtbihudWxsYWJsZSA9IGZhbHNlKQogICAgdmFyIGNyZWF0ZWRBdDogSW5zdGFudCA9IEluc3RhbnQubm93KCkKKQoKQEVudGl0eQpAVGFibGUobmFtZSA9ICJzb2Z0d2FyZV92ZXJzaW9uIikKY2xhc3MgU29mdHdhcmVWZXJzaW9uKAogICAgQElkCiAgICB2YXIgaWQ6IFVVSUQ/ID0gbnVsbCwKCiAgICBATWFueVRvT25lKGZldGNoID0gRmV0Y2hUeXBlLkxBWlkpCiAgICBASm9pbkNvbHVtbihuYW1lID0gInNvZnR3YXJlX2lkIiwgbnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciBzb2Z0d2FyZTogU29mdHdhcmUgPSBTb2Z0d2FyZSgpLAoKICAgIEBNYW55VG9PbmUoZmV0Y2ggPSBGZXRjaFR5cGUuTEFaWSkKICAgIEBKb2luQ29sdW1uKG5hbWUgPSAib3NfcmVsZWFzZV9pZCIsIG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgb3NSZWxlYXNlOiBPc1JlbGVhc2UgPSBPc1JlbGVhc2UoKSwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgdmVyc2lvbjogU3RyaW5nID0gIiIsCgogICAgQENvbHVtbihudWxsYWJsZSA9IGZhbHNlKQogICAgdmFyIG1ldGhvZDogU3RyaW5nID0gInRhcmJhbGwiLAoKICAgIEBDb2x1bW4obnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciBzb3VyY2U6IFN0cmluZyA9ICIiLAoKICAgIEBDb2x1bW4obmFtZSA9ICJwYWNrYWdlX25hbWUiKQogICAgdmFyIHBhY2thZ2VOYW1lOiBTdHJpbmc/ID0gbnVsbCwKCiAgICB2YXIgdmVuZG9yOiBTdHJpbmc/ID0gbnVsbCwKCiAgICB2YXIgbm90ZXM6IFN0cmluZz8gPSBudWxsLAoKICAgIEBDb2x1bW4obnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciBwdWJsaXNoZWQ6IEJvb2xlYW4gPSBmYWxzZSwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgY3JlYXRlZEF0OiBJbnN0YW50ID0gSW5zdGFudC5ub3coKSwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgdXBkYXRlZEF0OiBJbnN0YW50ID0gSW5zdGFudC5ub3coKQopCgpARW50aXR5CkBUYWJsZShuYW1lID0gInBhY2siLCB1bmlxdWVDb25zdHJhaW50cyA9IFtVbmlxdWVDb25zdHJhaW50KGNvbHVtbk5hbWVzID0gWyJjb2RlIl0pXSkKY2xhc3MgUGFjaygKICAgIEBJZAogICAgdmFyIGlkOiBVVUlEPyA9IG51bGwsCgogICAgQENvbHVtbihudWxsYWJsZSA9IGZhbHNlKQogICAgdmFyIGNvZGU6IFN0cmluZyA9ICIiLAoKICAgIEBDb2x1bW4obnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciBuYW1lOiBTdHJpbmcgPSAiIiwKCiAgICB2YXIgZGVzY3JpcHRpb246IFN0cmluZz8gPSBudWxsLAoKICAgIEBDb2x1bW4obnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgY3JlYXRlZEF0OiBJbnN0YW50ID0gSW5zdGFudC5ub3coKQopCgpARW50aXR5CkBUYWJsZShuYW1lID0gInBhY2tfaXRlbSIpCmNsYXNzIFBhY2tJdGVtKAogICAgQElkCiAgICB2YXIgaWQ6IFVVSUQ/ID0gbnVsbCwKCiAgICBATWFueVRvT25lKGZldGNoID0gRmV0Y2hUeXBlLkxBWlkpCiAgICBASm9pbkNvbHVtbihuYW1lID0gInBhY2tfaWQiLCBudWxsYWJsZSA9IGZhbHNlKQogICAgdmFyIHBhY2s6IFBhY2sgPSBQYWNrKCksCgogICAgQE1hbnlUb09uZShmZXRjaCA9IEZldGNoVHlwZS5MQVpZKQogICAgQEpvaW5Db2x1bW4obmFtZSA9ICJzb2Z0d2FyZV9pZCIsIG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgc29mdHdhcmU6IFNvZnR3YXJlID0gU29mdHdhcmUoKSwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgcmVxdWlyZWQ6IEJvb2xlYW4gPSB0cnVlLAoKICAgIEBDb2x1bW4obmFtZSA9ICJkZWZhdWx0X3ZlcnNpb24iKQogICAgdmFyIGRlZmF1bHRWZXJzaW9uOiBTdHJpbmc/ID0gbnVsbCwKCiAgICBAQ29sdW1uKG5hbWUgPSAiYWx0ZXJuYXRpdmVzX2NzdiIpCiAgICB2YXIgYWx0ZXJuYXRpdmVzQ3N2OiBTdHJpbmc/ID0gbnVsbCwKCiAgICBAQ29sdW1uKG5hbWUgPSAic29ydF9vcmRlciIsIG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgc29ydE9yZGVyOiBJbnQgPSAwCikKCkBFbnRpdHkKQFRhYmxlKG5hbWUgPSAic2NyaXB0IikKY2xhc3MgU2NyaXB0KAogICAgQElkCiAgICB2YXIgaWQ6IFVVSUQ/ID0gbnVsbCwKCiAgICBATWFueVRvT25lKGZldGNoID0gRmV0Y2hUeXBlLkxBWlkpCiAgICBASm9pbkNvbHVtbihuYW1lID0gInBhY2tfaWQiLCBudWxsYWJsZSA9IGZhbHNlKQogICAgdmFyIHBhY2s6IFBhY2sgPSBQYWNrKCksCgogICAgQENvbHVtbihudWxsYWJsZSA9IGZhbHNlKQogICAgdmFyIHJlcG86IFN0cmluZyA9ICIiLAoKICAgIEBDb2x1bW4obnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciByZWY6IFN0cmluZyA9ICIiLAoKICAgIEBDb2x1bW4obnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciBwYXRoOiBTdHJpbmcgPSAiIiwKCiAgICBAQ29sdW1uKG5hbWUgPSAic2hhMjU2IiwgbnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciBzaGEyNTY6IFN0cmluZyA9ICIiLAoKICAgIHZhciBwdWJsaXNoZWRBdDogSW5zdGFudD8gPSBudWxsLAoKICAgIEBDb2x1bW4obnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciBjcmVhdGVkQXQ6IEluc3RhbnQgPSBJbnN0YW50Lm5vdygpCikKCkBFbnRpdHkKQFRhYmxlKG5hbWUgPSAiYXVkaXRfbG9nIikKY2xhc3MgQXVkaXRMb2coCiAgICBASWQKICAgIHZhciBpZDogVVVJRD8gPSBudWxsLAoKICAgIEBDb2x1bW4obnVsbGFibGUgPSBmYWxzZSkKICAgIHZhciBvcGVyYXRvcjogU3RyaW5nID0gIiIsCgogICAgQENvbHVtbihudWxsYWJsZSA9IGZhbHNlKQogICAgdmFyIGFjdGlvbjogU3RyaW5nID0gIiIsCgogICAgQENvbHVtbihudWxsYWJsZSA9IGZhbHNlKQogICAgdmFyIHRhcmdldDogU3RyaW5nID0gIiIsCgogICAgQENvbHVtbihuYW1lID0gImJlZm9yZV9qc29uIiwgY29sdW1uRGVmaW5pdGlvbiA9ICJ0ZXh0IikKICAgIHZhciBiZWZvcmVKc29uOiBTdHJpbmc/ID0gbnVsbCwKCiAgICBAQ29sdW1uKG5hbWUgPSAiYWZ0ZXJfanNvbiIsIGNvbHVtbkRlZmluaXRpb24gPSAidGV4dCIpCiAgICB2YXIgYWZ0ZXJKc29uOiBTdHJpbmc/ID0gbnVsbCwKCiAgICBAQ29sdW1uKG51bGxhYmxlID0gZmFsc2UpCiAgICB2YXIgdHM6IEluc3RhbnQgPSBJbnN0YW50Lm5vdygpCikK
+package dev.knoshop.server.domain.entity
+
+import jakarta.persistence.Column
+import jakarta.persistence.Entity
+import jakarta.persistence.FetchType
+import jakarta.persistence.Id
+import jakarta.persistence.JoinColumn
+import jakarta.persistence.ManyToOne
+import jakarta.persistence.Table
+import jakarta.persistence.UniqueConstraint
+import java.time.Instant
+import java.time.LocalDate
+import java.util.UUID
+
+@Entity
+@Table(name = "os_release", uniqueConstraints = [UniqueConstraint(columnNames = ["family", "version", "arch"])])
+class OsRelease(
+    @Id
+    var id: UUID? = null,
+
+    @Column(nullable = false)
+    var family: String = "",
+
+    @Column(nullable = false)
+    var version: String = "",
+
+    var codename: String? = null,
+
+    @Column(nullable = false)
+    var arch: String = "",
+
+    var eolDate: LocalDate? = null,
+
+    @Column(nullable = false)
+    var enabled: Boolean = true,
+
+    @Column(nullable = false)
+    var createdAt: Instant = Instant.now(),
+
+    @Column(nullable = false)
+    var updatedAt: Instant = Instant.now()
+)
+
+@Entity
+@Table(name = "software", uniqueConstraints = [UniqueConstraint(columnNames = ["key"])])
+class Software(
+    @Id
+    var id: UUID? = null,
+
+    @Column(name = "key", nullable = false)
+    var key: String = "",
+
+    @Column(name = "display_name", nullable = false)
+    var displayName: String = "",
+
+    var category: String? = null,
+
+    @Column(nullable = false)
+    var createdAt: Instant = Instant.now()
+)
+
+@Entity
+@Table(name = "software_version")
+class SoftwareVersion(
+    @Id
+    var id: UUID? = null,
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "software_id", nullable = false)
+    var software: Software = Software(),
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "os_release_id", nullable = false)
+    var osRelease: OsRelease = OsRelease(),
+
+    @Column(nullable = false)
+    var version: String = "",
+
+    @Column(nullable = false)
+    var method: String = "tarball",
+
+    @Column(nullable = false)
+    var source: String = "",
+
+    @Column(name = "package_name")
+    var packageName: String? = null,
+
+    var vendor: String? = null,
+
+    var notes: String? = null,
+
+    @Column(nullable = false)
+    var published: Boolean = false,
+
+    @Column(nullable = false)
+    var createdAt: Instant = Instant.now(),
+
+    @Column(nullable = false)
+    var updatedAt: Instant = Instant.now()
+)
+
+@Entity
+@Table(name = "pack", uniqueConstraints = [UniqueConstraint(columnNames = ["code"])])
+class Pack(
+    @Id
+    var id: UUID? = null,
+
+    @Column(nullable = false)
+    var code: String = "",
+
+    @Column(nullable = false)
+    var name: String = "",
+
+    var description: String? = null,
+
+    @Column(nullable = false)
+    var enabled: Boolean = true,
+
+    @Column(nullable = false)
+    var createdAt: Instant = Instant.now()
+)
+
+@Entity
+@Table(name = "pack_item")
+class PackItem(
+    @Id
+    var id: UUID? = null,
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "pack_id", nullable = false)
+    var pack: Pack = Pack(),
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "software_id", nullable = false)
+    var software: Software = Software(),
+
+    @Column(nullable = false)
+    var required: Boolean = true,
+
+    @Column(name = "default_version")
+    var defaultVersion: String? = null,
+
+    @Column(name = "alternatives_csv")
+    var alternativesCsv: String? = null,
+
+    @Column(name = "sort_order", nullable = false)
+    var sortOrder: Int = 0
+)
+
+@Entity
+@Table(name = "script")
+class Script(
+    @Id
+    var id: UUID? = null,
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "pack_id", nullable = false)
+    var pack: Pack = Pack(),
+
+    @Column(nullable = false)
+    var repo: String = "",
+
+    @Column(nullable = false)
+    var ref: String = "",
+
+    @Column(nullable = false)
+    var path: String = "",
+
+    @Column(name = "sha256", nullable = false)
+    var sha256: String = "",
+
+    var publishedAt: Instant? = null,
+
+    @Column(nullable = false)
+    var createdAt: Instant = Instant.now()
+)
+
+@Entity
+@Table(name = "audit_log")
+class AuditLog(
+    @Id
+    var id: UUID? = null,
+
+    @Column(nullable = false)
+    var operator: String = "",
+
+    @Column(nullable = false)
+    var action: String = "",
+
+    @Column(nullable = false)
+    var target: String = "",
+
+    @Column(name = "before_json", columnDefinition = "text")
+    var beforeJson: String? = null,
+
+    @Column(name = "after_json", columnDefinition = "text")
+    var afterJson: String? = null,
+
+    @Column(nullable = false)
+    var ts: Instant = Instant.now()
+)

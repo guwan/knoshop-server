@@ -1,1 +1,20 @@
-W3ZlcnNpb25zXQprb3RsaW4gPSAiMi4yLjIwIgpzcHJpbmctYm9vdCA9ICI0LjIuMCIKZGVwZW5kZW5jeS1tYW5hZ2VtZW50ID0gIjEuMS43IgpzcHJpbmdkb2MgPSAiMy4yLjEiCmpqd3QgPSAiMC4xMi42IgpqYXZhLXRvb2xjaGFpbiA9ICIyNiIKCltsaWJyYXJpZXNdCnNwcmluZ2RvYy1vcGVuYXBpID0geyBtb2R1bGUgPSAib3JnLnNwcmluZ2RvYzpzcHJpbmdkb2Mtb3BlbmFwaS1zdGFydGVyLXdlYm12Yy11aSIsIHZlcnNpb24ucmVmID0gInNwcmluZ2RvYyIgfQpqand0LWFwaSA9IHsgbW9kdWxlID0gImlvLmpzb253ZWJ0b2tlbjpqand0LWFwaSIsIHZlcnNpb24ucmVmID0gImpqd3QiIH0Kamp3dC1pbXBsID0geyBtb2R1bGUgPSAiaW8uanNvbndlYnRva2VuOmpqd3QtaW1wbCIsIHZlcnNpb24ucmVmID0gImpqd3QiIH0Kamp3dC1qYWNrc29uID0geyBtb2R1bGUgPSAiaW8uanNvbndlYnRva2VuOmpqd3QtamFja3NvbiIsIHZlcnNpb24ucmVmID0gImpqd3QiIH0KCltwbHVnaW5zXQprb3RsaW4tanZtID0geyBpZCA9ICJvcmcuamV0YnJhaW5zLmtvdGxpbi5qdm0iLCB2ZXJzaW9uLnJlZiA9ICJrb3RsaW4iIH0Ka290bGluLXNwcmluZyA9IHsgaWQgPSAib3JnLmpldGJyYWlucy5rb3RsaW4ucGx1Z2luLnNwcmluZyIsIHZlcnNpb24ucmVmID0gImtvdGxpbiIgfQprb3RsaW4tanBhID0geyBpZCA9ICJvcmcuamV0YnJhaW5zLmtvdGxpbi5wbHVnaW4uanBhIiwgdmVyc2lvbi5yZWYgPSAia290bGluIiB9CnNwcmluZy1ib290ID0geyBpZCA9ICJvcmcuc3ByaW5nZnJhbWV3b3JrLmJvb3QiLCB2ZXJzaW9uLnJlZiA9ICJzcHJpbmctYm9vdCIgfQpkZXBlbmRlbmN5LW1hbmFnZW1lbnQgPSB7IGlkID0gImlvLnNwcmluZy5kZXBlbmRlbmN5LW1hbmFnZW1lbnQiLCB2ZXJzaW9uLnJlZiA9ICJkZXBlbmRlbmN5LW1hbmFnZW1lbnQiIH0K
+[versions]
+kotlin = "2.2.20"
+spring-boot = "4.2.0"
+dependency-management = "1.1.7"
+springdoc = "3.2.1"
+jjwt = "0.12.6"
+java-toolchain = "26"
+
+[libraries]
+springdoc-openapi = { module = "org.springdoc:springdoc-openapi-starter-webmvc-ui", version.ref = "springdoc" }
+jjwt-api = { module = "io.jsonwebtoken:jjwt-api", version.ref = "jjwt" }
+jjwt-impl = { module = "io.jsonwebtoken:jjwt-impl", version.ref = "jjwt" }
+jjwt-jackson = { module = "io.jsonwebtoken:jjwt-jackson", version.ref = "jjwt" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-spring = { id = "org.jetbrains.kotlin.plugin.spring", version.ref = "kotlin" }
+kotlin-jpa = { id = "org.jetbrains.kotlin.plugin.jpa", version.ref = "kotlin" }
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
+dependency-management = { id = "io.spring.dependency-management", version.ref = "dependency-management" }

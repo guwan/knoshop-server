@@ -1,1 +1,61 @@
-cGFja2FnZSBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLnJlcG9zaXRvcnkKCmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLmVudGl0eS5BdWRpdExvZwppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmRvbWFpbi5lbnRpdHkuT3NSZWxlYXNlCmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLmVudGl0eS5QYWNrCmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLmVudGl0eS5QYWNrSXRlbQppbXBvcnQgZGV2Lmtub3Nob3Auc2VydmVyLmRvbWFpbi5lbnRpdHkuU2NyaXB0CmltcG9ydCBkZXYua25vc2hvcC5zZXJ2ZXIuZG9tYWluLmVudGl0eS5Tb2Z0d2FyZVZlcnNpb24KaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsuZGF0YS5kb21haW4uUGFnZQppbXBvcnQgb3JnLnNwcmluZ2ZyYW1ld29yay5kYXRhLmRvbWFpbi5QYWdlYWJsZQppbXBvcnQgb3JnLnNwcmluZ2ZyYW1ld29yay5kYXRhLmpwYS5yZXBvc2l0b3J5LkpwYVJlcG9zaXRvcnkKaW1wb3J0IGphdmEudXRpbC5VVUlECgppbnRlcmZhY2UgT3NSZWxlYXNlUmVwb3NpdG9yeSA6IEpwYVJlcG9zaXRvcnk8T3NSZWxlYXNlLCBVVUlEPiB7CiAgICBmdW4gZmluZEJ5RmFtaWx5QW5kVmVyc2lvbkFuZEFyY2hBbmRFbmFibGVkVHJ1ZSgKICAgICAgICBmYW1pbHk6IFN0cmluZywKICAgICAgICB2ZXJzaW9uOiBTdHJpbmcsCiAgICAgICAgYXJjaDogU3RyaW5nCiAgICApOiBPc1JlbGVhc2U/CgogICAgZnVuIGZpbmRCeUZhbWlseUFuZEFyY2hBbmRFbmFibGVkVHJ1ZShmYW1pbHk6IFN0cmluZywgYXJjaDogU3RyaW5nKTogTGlzdDxPc1JlbGVhc2U+CiAgICBmdW4gZmluZEJ5RmFtaWx5QW5kRW5hYmxlZFRydWUoZmFtaWx5OiBTdHJpbmcpOiBMaXN0PE9zUmVsZWFzZT4KICAgIGZ1biBmaW5kQnlGYW1pbHlBbmRWZXJzaW9uQW5kQXJjaChmYW1pbHk6IFN0cmluZywgdmVyc2lvbjogU3RyaW5nLCBhcmNoOiBTdHJpbmcpOiBPc1JlbGVhc2U/Cn0KCmludGVyZmFjZSBTb2Z0d2FyZVJlcG9zaXRvcnkgOiBKcGFSZXBvc2l0b3J5PGRldi5rbm9zaG9wLnNlcnZlci5kb21haW4uZW50aXR5LlNvZnR3YXJlLCBVVUlEPiB7CiAgICBmdW4gZmluZEJ5S2V5KGtleTogU3RyaW5nKTogZGV2Lmtub3Nob3Auc2VydmVyLmRvbWFpbi5lbnRpdHkuU29mdHdhcmU/Cn0KCmludGVyZmFjZSBTb2Z0d2FyZVZlcnNpb25SZXBvc2l0b3J5IDogSnBhUmVwb3NpdG9yeTxTb2Z0d2FyZVZlcnNpb24sIFVVSUQ+IHsKICAgIGZ1biBmaW5kQWxsQnlPc1JlbGVhc2VJZEFuZFB1Ymxpc2hlZFRydWUob3NSZWxlYXNlSWQ6IFVVSUQpOiBMaXN0PFNvZnR3YXJlVmVyc2lvbj4KICAgIGZ1biBmaW5kQnlPc1JlbGVhc2VJZEFuZFNvZnR3YXJlSWRBbmRWZXJzaW9uQW5kUHVibGlzaGVkVHJ1ZSgKICAgICAgICBvc1JlbGVhc2VJZDogVVVJRCwKICAgICAgICBzb2Z0d2FyZUlkOiBVVUlELAogICAgICAgIHZlcnNpb246IFN0cmluZwogICAgKTogU29mdHdhcmVWZXJzaW9uPwoKICAgIGZ1biBmaW5kQWxsQnlPc1JlbGVhc2VJZEFuZFNvZnR3YXJlSWRBbmRQdWJsaXNoZWRUcnVlKAogICAgICAgIG9zUmVsZWFzZUlkOiBVVUlELAogICAgICAgIHNvZnR3YXJlSWQ6IFVVSUQKICAgICk6IExpc3Q8U29mdHdhcmVWZXJzaW9uPgp9CgppbnRlcmZhY2UgUGFja1JlcG9zaXRvcnkgOiBKcGFSZXBvc2l0b3J5PFBhY2ssIFVVSUQ+IHsKICAgIGZ1biBmaW5kQnlDb2RlQW5kRW5hYmxlZFRydWUoY29kZTogU3RyaW5nKTogUGFjaz8KICAgIGZ1biBmaW5kQWxsQnlFbmFibGVkVHJ1ZSgpOiBMaXN0PFBhY2s+CiAgICBmdW4gZmluZEJ5Q29kZShjb2RlOiBTdHJpbmcpOiBQYWNrPwp9CgppbnRlcmZhY2UgUGFja0l0ZW1SZXBvc2l0b3J5IDogSnBhUmVwb3NpdG9yeTxQYWNrSXRlbSwgVVVJRD4gewogICAgZnVuIGZpbmRBbGxCeVBhY2tJZE9yZGVyQnlTb3J0T3JkZXJBc2MocGFja0lkOiBVVUlEKTogTGlzdDxQYWNrSXRlbT4KfQoKaW50ZXJmYWNlIFNjcmlwdFJlcG9zaXRvcnkgOiBKcGFSZXBvc2l0b3J5PFNjcmlwdCwgVVVJRD4gewogICAgZnVuIGZpbmRGaXJzdEJ5UGFja0lkQW5kUHVibGlzaGVkQXROb3ROdWxsT3JkZXJCeVB1Ymxpc2hlZEF0RGVzYyhwYWNrSWQ6IFVVSUQpOiBTY3JpcHQ/CiAgICBmdW4gZmluZEFsbEJ5UGFja0lkKHBhY2tJZDogVVVJRCk6IExpc3Q8U2NyaXB0Pgp9CgppbnRlcmZhY2UgQXVkaXRMb2dSZXBvc2l0b3J5IDogSnBhUmVwb3NpdG9yeTxBdWRpdExvZywgVVVJRD4gewogICAgZnVuIGZpbmRBbGxCeU9yZGVyQnlUc0Rlc2MocGFnZWFibGU6IFBhZ2VhYmxlKTogUGFnZTxBdWRpdExvZz4KfQo=
+package dev.knoshop.server.domain.repository
+
+import dev.knoshop.server.domain.entity.AuditLog
+import dev.knoshop.server.domain.entity.OsRelease
+import dev.knoshop.server.domain.entity.Pack
+import dev.knoshop.server.domain.entity.PackItem
+import dev.knoshop.server.domain.entity.Script
+import dev.knoshop.server.domain.entity.SoftwareVersion
+import org.springframework.data.domain.Page
+import org.springframework.data.domain.Pageable
+import org.springframework.data.jpa.repository.JpaRepository
+import java.util.UUID
+
+interface OsReleaseRepository : JpaRepository<OsRelease, UUID> {
+    fun findByFamilyAndVersionAndArchAndEnabledTrue(
+        family: String,
+        version: String,
+        arch: String
+    ): OsRelease?
+
+    fun findByFamilyAndArchAndEnabledTrue(family: String, arch: String): List<OsRelease>
+    fun findByFamilyAndEnabledTrue(family: String): List<OsRelease>
+    fun findByFamilyAndVersionAndArch(family: String, version: String, arch: String): OsRelease?
+}
+
+interface SoftwareRepository : JpaRepository<dev.knoshop.server.domain.entity.Software, UUID> {
+    fun findByKey(key: String): dev.knoshop.server.domain.entity.Software?
+}
+
+interface SoftwareVersionRepository : JpaRepository<SoftwareVersion, UUID> {
+    fun findAllByOsReleaseIdAndPublishedTrue(osReleaseId: UUID): List<SoftwareVersion>
+    fun findByOsReleaseIdAndSoftwareIdAndVersionAndPublishedTrue(
+        osReleaseId: UUID,
+        softwareId: UUID,
+        version: String
+    ): SoftwareVersion?
+
+    fun findAllByOsReleaseIdAndSoftwareIdAndPublishedTrue(
+        osReleaseId: UUID,
+        softwareId: UUID
+    ): List<SoftwareVersion>
+}
+
+interface PackRepository : JpaRepository<Pack, UUID> {
+    fun findByCodeAndEnabledTrue(code: String): Pack?
+    fun findAllByEnabledTrue(): List<Pack>
+    fun findByCode(code: String): Pack?
+}
+
+interface PackItemRepository : JpaRepository<PackItem, UUID> {
+    fun findAllByPackIdOrderBySortOrderAsc(packId: UUID): List<PackItem>
+}
+
+interface ScriptRepository : JpaRepository<Script, UUID> {
+    fun findFirstByPackIdAndPublishedAtNotNullOrderByPublishedAtDesc(packId: UUID): Script?
+    fun findAllByPackId(packId: UUID): List<Script>
+}
+
+interface AuditLogRepository : JpaRepository<AuditLog, UUID> {
+    fun findAllByOrderByTsDesc(pageable: Pageable): Page<AuditLog>
+}
