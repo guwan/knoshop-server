@@ -35,6 +35,13 @@ interface SoftwareVersionRepository : JpaRepository<SoftwareVersion, UUID> {
         version: String
     ): SoftwareVersion?
 
+    /** 不区分 published 的唯一性查找（批量导入 upsert 用）。 */
+    fun findByOsReleaseIdAndSoftwareIdAndVersion(
+        osReleaseId: UUID,
+        softwareId: UUID,
+        version: String
+    ): SoftwareVersion?
+
     fun findAllByOsReleaseIdAndSoftwareIdAndPublishedTrue(
         osReleaseId: UUID,
         softwareId: UUID

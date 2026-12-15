@@ -131,7 +131,7 @@ class ResolveService(
             items += chosen.toDto(alternatives.distinct().sortedWith(::compareVersions))
         }
 
-        val script = scriptRepository.findFirstByPackIdAndPublishedAtNotNullOrderByPublishedAtDesc(pack.id)
+        val script = scriptRepository.findFirstByPackIdAndPublishedAtNotNullOrderByPublishedAtDesc(pack.id!!)
             ?: throw ApiException(
                 HttpStatus.NOT_FOUND,
                 ErrorCodes.NOT_FOUND,

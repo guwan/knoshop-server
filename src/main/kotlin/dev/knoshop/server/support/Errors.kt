@@ -12,6 +12,7 @@ object ErrorCodes {
     const val UNAUTHORIZED = "KSH-4010"
     const val FORBIDDEN = "KSH-4030"
     const val NOT_FOUND = "KSH-4040"
+    const val CONFLICT = "KSH-4090"
     const val VALIDATION = "KSH-4220"
     const val UNSUPPORTED_OS = "KSH-4404"
     const val CATALOG_UNAVAILABLE = "KSH-5301"

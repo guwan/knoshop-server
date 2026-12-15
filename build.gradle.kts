@@ -1,7 +1,7 @@
 plugins {
-    kotlin("jvm") version "2.2.20"
-    kotlin("plugin.spring") version "2.2.20"
-    kotlin("plugin.jpa") version "2.2.20"
+    kotlin("jvm") version "2.4.0"
+    kotlin("plugin.spring") version "2.4.0"
+    kotlin("plugin.jpa") version "2.4.0"
     id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
 }
@@ -44,6 +44,8 @@ dependencies {
 }
 
 kotlin {
+    // 与 java toolchain(26) 对齐，避免 compileJava/compileKotlin JVM-target 不一致
+    jvmToolchain(26)
     compilerOptions {
         freeCompilerArgs.addAll("-Xjsr305=strict")
     }

@@ -50,6 +50,7 @@ class AdminController(
     private val softwareRepository: SoftwareRepository,
     private val softwareVersionRepository: SoftwareVersionRepository,
     private val packRepository: PackRepository,
+    private val packItemRepository: dev.knoshop.server.domain.repository.PackItemRepository,
     private val scriptRepository: ScriptRepository,
     private val auditLogRepository: AuditLogRepository,
     private val resolveService: ResolveService,
@@ -61,7 +62,8 @@ class AdminController(
 ) {
     /** 明文仅用于首次启动注入；进入内存后立即用 BCrypt(cost=12) 散列，不落库、不回显。 */
     private val bootstrapHash: String =
-        if (bootstrapPassword.startsWith("\$2")) bootstrapPassword else passwordEncoder.encode(bootstrapPassword)
+        if (bootstrapPassword.startsWith("\$2")) bootstrapPassword
+        else passwordEncoder.encode(bootstrapPassword) ?: error("password encoder returned null")
 
     @PostMapping("/auth/login")
     fun login(@RequestBody body: AdminLoginRequest): TokenResponse {
@@ -209,6 +211,104 @@ class AdminController(
         afterWrite(operator, "delete-software-version", "software_version/$id")
     }
 
+    /** 版本映射批量导出：与 import 对称，OS 用 family/version/arch 定位（不依赖 osReleaseId）。 */
+    @GetMapping("/software-versions/export")
+    fun exportSoftwareVersions(): List<Map<String, Any?>> =
+        softwareVersionRepository.findAll().map { sv ->
+            mapOf(
+                "softwareKey" to sv.software.key,
+                "osFamily" to sv.osRelease.family,
+                "osVersion" to sv.osRelease.version,
+                "arch" to sv.osRelease.arch,
+                "version" to sv.version,
+                "method" to sv.method,
+                "source" to sv.source,
+                "packageName" to sv.packageName,
+                "vendor" to sv.vendor,
+                "notes" to sv.notes,
+                "published" to sv.published
+            )
+        }
+
+    /**
+     * 版本映射批量导入（upsert）：按 osRelease(family/version/arch) + softwareKey + version 定位，
+     * 已存在则更新字段，不存在则创建。OS 不存在时报错，避免静默产生无法匹配的映射。
+     */
+    @PostMapping("/software-versions/import")
+    @Transactional
+    fun importSoftwareVersions(
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String,
+        @RequestBody rows: List<Map<String, Any>>
+    ): Map<String, Any?> {
+        if (rows.size > 5000) {
+            throw ApiException(HttpStatus.BAD_REQUEST, ErrorCodes.VALIDATION, "单次导入最多 5000 行")
+        }
+        var created = 0
+        var updated = 0
+        for (row in rows) {
+            val softwareKey = row["softwareKey"]?.toString()?.trim().orEmpty()
+            val family = row["osFamily"]?.toString()?.trim().orEmpty()
+            val osVersion = row["osVersion"]?.toString()?.trim().orEmpty()
+            val arch = row["arch"]?.toString()?.trim().orEmpty()
+            val version = row["version"]?.toString()?.trim().orEmpty()
+            val method = row["method"]?.toString()?.trim().orEmpty()
+            val source = row["source"]?.toString()?.trim().orEmpty()
+            if (softwareKey.isEmpty() || family.isEmpty() || osVersion.isEmpty() || arch.isEmpty()
+                || version.isEmpty() || method.isEmpty() || source.isEmpty()
+            ) {
+                throw ApiException(
+                    HttpStatus.BAD_REQUEST,
+                    ErrorCodes.VALIDATION,
+                    "缺少必填字段 softwareKey/osFamily/osVersion/arch/version/method/source"
+                )
+            }
+            val osRelease = osReleaseRepository.findByFamilyAndVersionAndArch(family, osVersion, arch)
+                ?: throw ApiException(
+                    HttpStatus.NOT_FOUND,
+                    ErrorCodes.NOT_FOUND,
+                    "OS 不存在：$family $osVersion $arch（请先在 OS 矩阵中创建后重新导入）"
+                )
+            val software = softwareRepository.findByKey(softwareKey)
+                ?: softwareRepository.save(
+                    dev.knoshop.server.domain.entity.Software(id = UUID.randomUUID(), key = softwareKey, displayName = softwareKey)
+                )
+            val existing = softwareVersionRepository.findByOsReleaseIdAndSoftwareIdAndVersion(
+                osRelease.id!!, software.id!!, version
+            )
+            if (existing != null) {
+                existing.method = method
+                existing.source = source
+                existing.packageName = row["packageName"]?.toString()
+                existing.vendor = row["vendor"]?.toString()
+                existing.notes = row["notes"]?.toString()
+                existing.published = row["published"] as? Boolean ?: existing.published
+                existing.updatedAt = Instant.now()
+                updated += 1
+            } else {
+                softwareVersionRepository.save(
+                    SoftwareVersion(
+                        id = UUID.randomUUID(),
+                        software = software,
+                        osRelease = osRelease,
+                        version = version,
+                        method = method,
+                        source = source,
+                        packageName = row["packageName"]?.toString(),
+                        vendor = row["vendor"]?.toString(),
+                        notes = row["notes"]?.toString(),
+                        published = row["published"] as? Boolean ?: true,
+                        createdAt = Instant.now(),
+                        updatedAt = Instant.now()
+                    )
+                )
+                created += 1
+            }
+        }
+        val summary = mapOf("total" to rows.size, "created" to created, "updated" to updated)
+        afterWrite(operator, "import-software-versions", "software_version", after = summary)
+        return summary
+    }
+
     @GetMapping("/packs")
     fun packs() = packRepository.findAll().map {
         mapOf(
@@ -251,6 +351,63 @@ class AdminController(
         entity.enabled = enabled
         afterWrite(operator, "toggle-pack", "pack/$id", after = mapOf("enabled" to enabled))
         return mapOf("id" to id.toString(), "enabled" to enabled)
+    }
+
+    @PutMapping("/packs/{id}")
+    @Transactional
+    fun updatePack(
+        @PathVariable id: UUID,
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String,
+        @RequestBody body: Map<String, Any>
+    ): Map<String, Any?> {
+        val entity = packRepository.findById(id)
+            .orElseThrow { ApiException(HttpStatus.NOT_FOUND, ErrorCodes.NOT_FOUND, "pack not found") }
+        val code = body["code"]?.toString()?.trim().orEmpty()
+        val name = body["name"]?.toString()?.trim().orEmpty()
+        if (!Regex("^[a-z0-9][a-z0-9-]{1,63}$").matches(code)) {
+            throw ApiException(HttpStatus.BAD_REQUEST, ErrorCodes.VALIDATION, "pack code must match ^[a-z0-9][a-z0-9-]{1,63}$")
+        }
+        if (name.isEmpty()) {
+            throw ApiException(HttpStatus.BAD_REQUEST, ErrorCodes.VALIDATION, "pack name is required")
+        }
+        val duplicate = packRepository.findByCode(code)
+        if (duplicate != null && duplicate.id != id) {
+            throw ApiException(HttpStatus.CONFLICT, ErrorCodes.CONFLICT, "pack code already exists: $code")
+        }
+        val before = mapOf(
+            "code" to entity.code, "name" to entity.name,
+            "description" to entity.description, "enabled" to entity.enabled
+        )
+        entity.code = code
+        entity.name = name
+        entity.description = body["description"]?.toString()
+        entity.enabled = body["enabled"] as? Boolean ?: entity.enabled
+        val after = mapOf(
+            "code" to entity.code, "name" to entity.name,
+            "description" to entity.description, "enabled" to entity.enabled
+        )
+        afterWrite(operator, "update-pack", "pack/$id", before, after)
+        return mapOf(
+            "id" to id.toString(), "code" to entity.code, "name" to entity.name,
+            "description" to entity.description, "enabled" to entity.enabled
+        )
+    }
+
+    @DeleteMapping("/packs/{id}")
+    @Transactional
+    fun deletePack(
+        @PathVariable id: UUID,
+        @RequestHeader(value = "X-Operator", defaultValue = "admin") operator: String
+    ) {
+        val entity = packRepository.findById(id)
+            .orElseThrow { ApiException(HttpStatus.NOT_FOUND, ErrorCodes.NOT_FOUND, "pack not found") }
+        // 先清关联脚本与包内软件项，再删包，避免悬挂引用破坏解析
+        val scripts = scriptRepository.findAllByPackId(entity.id!!)
+        scriptRepository.deleteAll(scripts)
+        val items = packItemRepository.findAllByPackIdOrderBySortOrderAsc(entity.id!!)
+        packItemRepository.deleteAll(items)
+        packRepository.delete(entity)
+        afterWrite(operator, "delete-pack", "pack/$id", before = mapOf("code" to entity.code, "scripts" to scripts.size, "items" to items.size))
     }
 
     @GetMapping("/scripts")
